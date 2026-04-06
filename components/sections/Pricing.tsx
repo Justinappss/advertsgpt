@@ -6,7 +6,7 @@ import { Check, Sparkles, ArrowRight, Zap, Target, Search, BarChart, Bot, Shield
 import { clsx } from "clsx";
 
 const AFFILIATE_URL = "https://app.aiclicks.io/welcome?via=justin";
-const AGENCY_BOOKING_URL = "mailto:hello@advertisegpt.ai?subject=AdvertiseGPT%20Agency%20Inquiry";
+const AGENCY_BOOKING_URL = "https://cal.com/andrius-stockunas-acqsh8/ai-seo-services-call?via=justin";
 
 const softwarePlans = [
     {
@@ -441,7 +441,7 @@ export function Pricing() {
                                             {/* CTA Button */}
                                             <a
                                                 href={activeUrl}
-                                                target={isManaged ? "_self" : "_blank"}
+                                                target="_blank"
                                                 rel="noopener noreferrer"
                                                 className={clsx(
                                                     "relative w-full py-4 px-6 rounded-2xl flex items-center justify-center gap-2.5 text-[11px] font-black uppercase tracking-[0.2em] transition-all duration-300 overflow-hidden group/btn",
