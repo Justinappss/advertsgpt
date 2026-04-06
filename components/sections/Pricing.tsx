@@ -463,12 +463,52 @@ export function Pricing() {
                     </div>
                 </AnimatePresence>
 
+                {/* Book a Call CTA — Managed/Done-For-You only */}
+                {isManaged && <motion.div
+                    initial={{ opacity: 0, y: 24 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.4 }}
+                    className="mt-16 relative overflow-hidden rounded-[32px] border border-white/10"
+                >
+                    {/* Gradient background */}
+                    <div className="absolute inset-0 bg-gradient-to-br from-violet-900/40 via-fuchsia-900/20 to-indigo-900/40" />
+                    <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-fuchsia-500/10 rounded-full blur-[80px] pointer-events-none" />
+                    {/* Top shimmer line */}
+                    <div className="absolute top-0 left-[10%] right-[10%] h-[1px] bg-gradient-to-r from-transparent via-violet-400/50 to-transparent" />
+
+                    <div className="relative z-10 py-14 px-8 text-center space-y-5">
+                        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 backdrop-blur-md">
+                            <Sparkles className="w-3.5 h-3.5 text-fuchsia-400" />
+                            <span className="text-[11px] font-mono tracking-[0.2em] text-fuchsia-300 uppercase font-bold">Ready to get recommended?</span>
+                        </div>
+                        <h3 className="text-4xl md:text-5xl font-display font-bold text-white tracking-tight">
+                            Be the <span className="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 to-violet-400">#1 Response</span> in AI
+                        </h3>
+                        <p className="text-gray-400 text-lg max-w-xl mx-auto leading-relaxed">
+                            Reach millions of consumers who are using AI to discover new products and brands
+                        </p>
+                        <div className="pt-2">
+                            <a
+                                href="https://cal.com/andrius-stockunas-acqsh8/ai-seo-services-call?via=justin"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-3 px-10 py-5 rounded-2xl bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white font-bold text-base hover:from-fuchsia-500 hover:to-violet-500 hover:scale-[1.03] hover:shadow-[0_12px_50px_-8px_rgba(217,70,239,0.7)] transition-all duration-300 shadow-[0_8px_40px_-8px_rgba(139,92,246,0.5)] relative overflow-hidden group/cta"
+                            >
+                                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover/cta:translate-x-full transition-transform duration-700" />
+                                <span className="relative z-10">Speak with an AI SEO specialist</span>
+                                <ArrowRight className="w-5 h-5 relative z-10 group-hover/cta:translate-x-1 transition-transform duration-300" />
+                            </a>
+                        </div>
+                    </div>
+                </motion.div>}
+
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.5 }}
-                    className="mt-16 text-center"
+                    className="mt-8 text-center"
                 >
                     <p className="text-[11px] text-gray-500 font-mono uppercase tracking-[0.2em] flex items-center justify-center gap-2">
                         <Lock className="w-3 h-3 text-green-500" />
