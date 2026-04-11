@@ -174,7 +174,7 @@ async function queryClaude(companyName: string, domain: string, productsServices
         const response = await fetch("https://api.anthropic.com/v1/messages", {
             method: "POST",
             headers: { "Content-Type": "application/json", "x-api-key": apiKey, "anthropic-version": "2023-06-01" },
-            body: JSON.stringify({ model: "claude-3-5-haiku-20241022", max_tokens: 800, messages: [{ role: "user", content: query }] }),
+            body: JSON.stringify({ model: "claude-haiku-4-5-20251001", max_tokens: 800, messages: [{ role: "user", content: query }] }),
         });
 
         if (!response.ok) {
@@ -238,7 +238,7 @@ async function queryGemini(companyName: string, domain: string, productsServices
 
     try {
         const query = `Provide a professional overview of the company "${companyName}". Describe its role and industry. If you have no information about them, reply exactly with "Unknown brand".`;
-        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`, {
+        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ contents: [{ parts: [{ text: query }] }] }),
