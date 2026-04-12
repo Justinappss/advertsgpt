@@ -975,7 +975,7 @@ export function AEOGraderTool() {
 
                                                             <div className="space-y-4">
                                                                 <Button onClick={handleSubscribe} variant="glow" size="lg" className="w-full h-14 text-base font-bold rounded-2xl" icon={<Sparkles className="w-5 h-5" />}>
-                                                                    Unlock Full Report — £10
+                                                                    Unlock Full Report — £19.99
                                                                 </Button>
                                                             </div>
 
