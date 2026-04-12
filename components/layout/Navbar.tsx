@@ -9,12 +9,12 @@ import Link from "next/link";
 import { clsx } from "clsx";
 
 const SERVICES_DROPDOWN = [
-    { icon: Search, title: "Prompt Intelligence Engine", desc: "Discover exact prompts your buyers ask AI", color: "text-cyan-400", href: "#services" },
-    { icon: Globe, title: "Multi-Model Monitoring", desc: "Track your brand across 10 AI platforms", color: "text-violet-400", href: "#services" },
-    { icon: Zap, title: "Strategic Action Plans", desc: "Clear 90-day roadmap to AI visibility", color: "text-amber-400", href: "#services" },
-    { icon: Send, title: "Citation Outreach System", desc: "Get mentioned on sources AI engines cite", color: "text-emerald-400", href: "#services" },
-    { icon: TrendingUp, title: "Opportunity Scanner", desc: "Find gaps your competitors are missing", color: "text-rose-400", href: "#services" },
-    { icon: Bot, title: "Autonomous AI Agents", desc: "24/7 execution — content, fixing, tracking", color: "text-blue-400", href: "#services" },
+    { icon: Search, title: "Prompt Intelligence Engine", desc: "Discover exact prompts your buyers ask AI", color: "text-cyan-400", href: "https://app.aiclicks.io/welcome?via=justin" },
+    { icon: Globe, title: "Multi-Model Monitoring", desc: "Track your brand across 10 AI platforms", color: "text-violet-400", href: "https://app.aiclicks.io/welcome?via=justin" },
+    { icon: Zap, title: "Strategic Action Plans", desc: "Clear 90-day roadmap to AI visibility", color: "text-amber-400", href: "#pricing" },
+    { icon: Send, title: "Citation Outreach System", desc: "Get mentioned on sources AI engines cite", color: "text-emerald-400", href: "#pricing" },
+    { icon: TrendingUp, title: "Opportunity Scanner", desc: "Find gaps your competitors are missing", color: "text-rose-400", href: "https://app.aiclicks.io/welcome?via=justin" },
+    { icon: Bot, title: "Autonomous AI Agents", desc: "24/7 execution — content, fixing, tracking", color: "text-blue-400", href: "#pricing" },
 ];
 
 export function Navbar() {
@@ -81,6 +81,8 @@ export function Navbar() {
                                                         <a
                                                             key={service.title}
                                                             href={service.href}
+                                                            target={service.href.startsWith("http") ? "_blank" : undefined}
+                                                            rel={service.href.startsWith("http") ? "noopener noreferrer" : undefined}
                                                             onClick={() => setIsServicesOpen(false)}
                                                             className="flex items-start gap-3 p-3 rounded-xl hover:bg-white/[0.04] transition-colors group"
                                                         >
