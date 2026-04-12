@@ -1,14 +1,14 @@
 import { Hero } from "@/components/sections/Hero";
-import { SplineShowcase } from "@/components/sections/SplineShowcase";
 import { WhatWeDo } from "@/components/sections/WhatWeDo";
 import { Services } from "@/components/sections/Services";
 import { AEOGraderTool } from "@/components/sections/AEOGraderTool";
 import { Pricing } from "@/components/sections/Pricing";
+import { Testimonials } from "@/components/sections/Testimonials";
 import { FAQSection } from "@/components/sections/FAQSection";
+import { BlogPreview } from "@/components/sections/BlogPreview";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { GlobalGlow } from "@/components/ui/GlobalGlow";
-import { LocalSearchActivity } from "@/components/ui/LocalSearchActivity";
 
 export default function Home() {
     return (
@@ -17,7 +17,7 @@ export default function Home() {
       <Navbar />
 
       <Hero />
-      
+
       {/* High-Converting Funnel Priority 1: The interactive tool */}
       <AEOGraderTool />
 
@@ -27,10 +27,15 @@ export default function Home() {
       {/* Services section */}
       <Services />
 
+      {/* Social proof before the close */}
+      <Testimonials />
+
       {/* Funnel Priority 3: The Close */}
       <Pricing />
 
       <FAQSection />
+
+      <BlogPreview />
 
       <Footer />
     </main>

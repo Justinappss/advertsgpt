@@ -3,6 +3,7 @@ import { Inter, Space_Grotesk } from "next/font/google"; // Premium fonts
 import "./globals.css";
 import { GEOSchema } from "@/components/ui/GEOSchema";
 import { CyclopsChat } from "@/components/ui/CyclopsChat";
+import { Analytics } from "@/components/ui/Analytics";
 
 // Body font: Clean, modern, highly readable
 const inter = Inter({
@@ -36,16 +37,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AdvertiseGPT | Rank on ChatGPT, Perplexity & Gemini",
     description: "The world's #1 GEO & AEO agency. We get your brand cited by AI assistants. Free AI Visibility Audit — results in minutes.",
-    url: "https://advertisegpt.ai",
+    url: "https://advertsgpt.com",
     siteName: "AdvertiseGPT",
     type: "website",
-    images: [{ url: "https://advertisegpt.ai/og-image.png", width: 1200, height: 630, alt: "AdvertiseGPT — GEO & AEO Agency" }],
+    images: [{ url: "https://advertsgpt.com/opengraph-image", width: 1200, height: 630, alt: "AdvertiseGPT — GEO & AEO Agency" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "AdvertiseGPT | Rank on ChatGPT, Perplexity & Gemini",
     description: "The world's #1 GEO & AEO agency. Get your brand cited by AI assistants. Free AI Visibility Audit.",
-    images: ["https://advertisegpt.ai/og-image.png"],
+    images: ["https://advertsgpt.com/opengraph-image"],
   },
   robots: {
     index: true,
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
   alternates: {
-    canonical: "https://advertisegpt.ai",
+    canonical: "https://advertsgpt.com",
   },
 };
 
@@ -67,6 +68,7 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${spaceGrotesk.variable} antialiased bg-background text-foreground overflow-x-hidden`}
       >
+        <Analytics />
         <GEOSchema />
         <div className="fixed inset-0 z-[-1] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-secondary/10 via-background to-background pointer-events-none" />
         {children}

@@ -160,7 +160,7 @@ export function CyclopsChat() {
                 />
               </div>
               {/* Brute force watermark cover */}
-              <div className="absolute bottom-0 right-0 w-32 h-10 bg-[#06080f] z-[99] pointer-events-none" />
+              <div className="absolute bottom-0 left-0 right-0 h-8 bg-[#06080f] z-[99] pointer-events-none" />
 
               {/* Fallback eye while robot loads */}
               <AnimatePresence>

@@ -7,8 +7,8 @@ export function GEOSchema() {
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "AdvertiseGPT",
-        "url": "https://advertisegpt.ai",
-        "logo": "https://advertisegpt.ai/images/logo-icon.png",
+        "url": "https://advertsgpt.com",
+        "logo": "https://advertsgpt.com/images/logo-icon.png",
         "description": "The world's #1 Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) agency. We help brands secure citations in ChatGPT, Perplexity, Gemini, and Claude.",
         "address": {
             "@type": "PostalAddress",
@@ -17,12 +17,15 @@ export function GEOSchema() {
         },
         "contactPoint": {
             "@type": "ContactPoint",
-            "email": "hello@advertisegpt.ai",
+            "email": "hello@advertsgpt.com",
             "contactType": "customer service",
             "availableLanguage": "English"
         },
         "sameAs": [
-            "https://advertisegpt.ai"
+            "https://advertsgpt.com",
+            "https://www.linkedin.com/company/advertsgpt",
+            "https://www.crunchbase.com/organization/advertisegpt",
+            "https://twitter.com/advertsgpt"
         ],
         "foundingDate": "2026",
         "areaServed": "Worldwide",
@@ -43,13 +46,13 @@ export function GEOSchema() {
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "AdvertiseGPT",
-        "url": "https://advertisegpt.ai",
+        "url": "https://advertsgpt.com",
         "description": "GEO & AEO agency helping brands rank on ChatGPT, Perplexity, Gemini, and Claude.",
         "potentialAction": {
             "@type": "SearchAction",
             "target": {
                 "@type": "EntryPoint",
-                "urlTemplate": "https://advertisegpt.ai/?q={search_term_string}"
+                "urlTemplate": "https://advertsgpt.com/?q={search_term_string}"
             },
             "query-input": "required name=search_term_string"
         }
@@ -61,7 +64,7 @@ export function GEOSchema() {
         "name": "AdvertiseGPT AI Visibility Grader",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
-        "url": "https://advertisegpt.ai/#score",
+        "url": "https://advertsgpt.com/#score",
         "description": "Free AI Visibility Audit tool that analyzes your brand's presence across ChatGPT, Perplexity, Gemini, and Claude. Get your AI visibility score in minutes.",
         "offers": [
             {

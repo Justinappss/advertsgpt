@@ -6,7 +6,7 @@ import Link from "next/link";
 
 const WHATSAPP_NUMBER = "447475278140";
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=Hi%20AdvertiseGPT%2C%20I%27d%20like%20to%20learn%20more%20about%20your%20AEO%20services.`;
-const LINKEDIN_URL = "https://www.linkedin.com/in/justin-pirrie/";
+const LINKEDIN_URL = "https://www.linkedin.com/company/advertsgpt";
 
 function LinkedInIcon({ className }: { className?: string }) {
     return (
@@ -43,7 +43,7 @@ export function Footer() {
                         </p>
                         <div className="flex gap-3">
                             <a
-                                href="mailto:hello@advertisegpt.ai"
+                                href="mailto:hello@advertsgpt.com"
                                 className="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary/40 transition-all text-xs font-bold"
                                 aria-label="Email"
                             >
@@ -92,10 +92,11 @@ export function Footer() {
                         <h4 className="text-white font-bold mb-6">Resources</h4>
                         <ul className="space-y-4">
                             {[
-                                { label: "GEO Checklist", href: "#score" },
-                                { label: "Case Studies", href: "mailto:hello@advertisegpt.ai" },
-                                { label: "Industry Reports", href: "mailto:hello@advertisegpt.ai" },
-                                { label: "API Docs", href: "mailto:hello@advertisegpt.ai" },
+                                { label: "Free AEO Audit", href: "/#score" },
+                                { label: "What Is GEO?", href: "/blog/what-is-geo-optimization" },
+                                { label: "How to Rank in ChatGPT", href: "/blog/how-to-rank-in-chatgpt" },
+                                { label: "AEO vs SEO Guide", href: "/blog/aeo-vs-seo" },
+                                { label: "All Articles", href: "/blog" },
                             ].map(({ label, href }) => (
                                 <li key={label}>
                                     <a href={href} className="text-sm text-gray-400 hover:text-white transition-colors">
@@ -112,7 +113,7 @@ export function Footer() {
                         <ul className="space-y-4">
                             <li className="flex items-center gap-3 text-sm text-gray-400">
                                 <Mail className="w-4 h-4 text-primary" />
-                                <a href="mailto:hello@advertisegpt.ai" className="hover:text-primary transition-colors">hello@advertisegpt.ai</a>
+                                <a href="mailto:hello@advertsgpt.com" className="hover:text-primary transition-colors">hello@advertsgpt.com</a>
                             </li>
 <li>
                                 <a
@@ -140,8 +141,9 @@ export function Footer() {
                 <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-gray-500 font-mono uppercase tracking-widest">
                     <p>© 2026 AdvertiseGPT AI. All rights reserved.</p>
                     <div className="flex gap-8">
-                        <a href="mailto:hello@advertisegpt.ai?subject=Privacy%20Policy%20Inquiry" className="hover:text-white transition-colors">Privacy Policy</a>
-                        <a href="mailto:hello@advertisegpt.ai?subject=Terms%20of%20Service%20Inquiry" className="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="/privacy" className="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="/terms" className="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="/blog" className="hover:text-white transition-colors">Blog</a>
                     </div>
                 </div>
             </div>

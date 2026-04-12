@@ -91,7 +91,7 @@ export function WhatWeDo() {
                         transition={{ delay: 0.1 }}
                         className="text-gray-400 text-lg leading-relaxed"
                     >
-                        From URL to AI domination. Our proven formula has helped 1,000+ businesses become the top recommendation across ChatGPT, Gemini, and Perplexity.
+                        From URL to AI domination. Our proven 4-step framework gets your brand cited and recommended across ChatGPT, Gemini, and Perplexity.
                     </motion.p>
                 </div>
 

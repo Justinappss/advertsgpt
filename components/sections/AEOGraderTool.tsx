@@ -134,8 +134,7 @@ export function AEOGraderTool() {
                 if (data.authenticated) {
                     setIsPremium(data.isPremium);
                     setUser(data.user);
-                    // DEV PREVIEW: gating disabled — re-enable line below before launch
-                    // setIsGated(!data.isPremium);
+                    setIsGated(!data.isPremium);
                 }
             })
             .catch(() => {});
@@ -170,7 +169,7 @@ export function AEOGraderTool() {
 
     const [result, setResult] = useState<AnalysisResult | null>(null);
     const [errors, setErrors] = useState<Record<string, string>>({});
-    const [isGated, setIsGated] = useState(false); // DEV PREVIEW — set back to true before launch
+    const [isGated, setIsGated] = useState(true);
     const [isUnlocking, setIsUnlocking] = useState(false);
     const [unlockSuccess, setUnlockSuccess] = useState(false);
     const resultsRef = useRef<HTMLDivElement>(null);

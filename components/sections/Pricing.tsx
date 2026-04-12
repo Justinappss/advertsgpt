@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Check, Sparkles, ArrowRight, Zap, Target, Search, BarChart, Bot, ShieldCheck, Clock, Lock, Brain, Network, TrendingUp } from "lucide-react";
+import { Check, Sparkles, ArrowRight, Zap, Target, Search, BarChart, Bot, ShieldCheck, Clock, Lock, Brain, TrendingUp, Users, Trophy, AlertTriangle, Globe, DollarSign, Eye, Award, Flame } from "lucide-react";
 import { clsx } from "clsx";
 
 const AFFILIATE_URL = "https://app.aiclicks.io/welcome?via=justin";
@@ -68,16 +68,16 @@ const softwarePlans = [
 const agencyPlans = [
     {
         name: "Foundation",
-        description: "Kickstart your AI visibility with foundational PR + SEO.",
-        price: "$1,999",
+        description: "Get your brand showing up in AI results within 60 days — fully done for you.",
+        price: "$1,699",
         popular: false,
         features: [
-            "Full AI Tracking Tools Setup",
-            "3 LLMs Visibility Audit",
-            "5 AI Optimized Blogs Authored",
-            "Off-site citation opportunities list",
-            "Custom AI Content Calendar",
-            "30 Dedicated Execution Hours",
+            "Ranked across 3 AI platforms in 60 days",
+            "Full AI visibility audit — see every gap vs. competitors",
+            "5 citation-engineered content pieces AI models reference",
+            "10+ authoritative placements that build AI brand trust",
+            "Custom 90-day AI domination roadmap for your niche",
+            "Dedicated AI SEO specialist — zero effort from you",
         ],
         ctaText: "Book Your Strategy Call",
         gradient: "from-emerald-400 to-teal-500",
@@ -86,34 +86,34 @@ const agencyPlans = [
     },
     {
         name: "Growth",
-        description: "Aggressive multi-platform optimization for real rankings.",
-        price: "$3,699",
+        description: "Become the brand AI recommends whenever buyers search your category.",
+        price: "$3,199",
         popular: true,
         features: [
-            "6 LLMs Visibility Audit",
-            "7 AI Optimized Blogs Authored",
-            "3 High-Authority Backlinks",
-            "Active Reddit Webutation™ Mgt",
-            "5 Contextual Community Mentions",
-            "50 Dedicated Execution Hours",
+            "Dominate 6 AI platforms — ChatGPT, Perplexity, Gemini & more",
+            "7 AI-optimised content assets that win citations every month",
+            "3 high-authority backlinks — the #1 trust signal AI models use",
+            "Reddit reputation management in communities LLMs train on",
+            "5 brand mentions planted in spaces AI actively indexes",
+            "50 hours of elite execution — you focus on your business",
         ],
-        ctaText: "Build A Custom Campaign",
+        ctaText: "Build My AI Presence",
         gradient: "from-violet-400 to-fuchsia-500",
         border: "border-fuchsia-500/40",
         bgHover: "hover:bg-fuchsia-500/10",
     },
     {
         name: "Optimization Pro",
-        description: "Total domination across ChatGPT, Perplexity, and Gemini.",
-        price: "$5,999",
+        description: "Full-market AI ownership. Your brand, on every platform, for every relevant query.",
+        price: "$4,999",
         popular: false,
         features: [
-            "10 High-Authority Backlinks",
-            "10 AI Optimized Blogs Authored",
-            "20 Contextual Reddit Mentions",
-            "10 Industry Directory Placements",
-            "VIP Account Management & KPIs",
-            "80 Dedicated Execution Hours",
+            "Total AI market ownership — 6+ platforms, zero blind spots",
+            "10 authoritative backlinks cementing you in AI memory",
+            "10 citation-optimised content pieces published monthly",
+            "20 Reddit placements in the exact communities LLMs index",
+            "10 industry directory listings across AI-crawled sources",
+            "VIP account manager, weekly updates & monthly KPI reports",
         ],
         ctaText: "Dominate The Market",
         gradient: "from-rose-400 to-red-500",
@@ -129,131 +129,630 @@ const ManagedSalesPitch = () => (
         exit={{ opacity: 0, height: 0 }}
         className="mb-20 overflow-hidden"
     >
-        <div className="relative p-10 md:p-16 rounded-[40px] border border-white/10 bg-black/40 backdrop-blur-3xl overflow-hidden shadow-2xl mb-12 group">
-            {/* Animated Glow Container */}
-            <div className="absolute inset-0 pointer-events-none opacity-50 group-hover:opacity-100 transition-opacity duration-1000">
-                <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-gradient-to-bl from-fuchsia-500/20 to-transparent blur-[120px] rounded-full translate-x-1/3 -translate-y-1/3 mix-blend-screen animate-pulse-slow" />
-                <div className="absolute bottom-0 left-0 w-[800px] h-[800px] bg-gradient-to-tr from-blue-500/20 to-transparent blur-[120px] rounded-full -translate-x-1/3 translate-y-1/3 mix-blend-screen" />
+
+        {/* ── HERO ─────────────────────────────────────────────────────── */}
+        <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+            className="relative rounded-[40px] overflow-hidden mb-6"
+        >
+            {/* Gradient border */}
+            <div className="absolute inset-0 rounded-[40px] bg-gradient-to-br from-fuchsia-500/40 via-violet-500/20 to-blue-500/30 p-[1px]">
+                <div className="absolute inset-0 rounded-[40px] bg-[#07060f]" />
             </div>
 
-            <div className="relative z-10 max-w-4xl mx-auto text-center space-y-8 mb-20">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-fuchsia-500/30 bg-fuchsia-500/10 shadow-[0_0_30px_rgba(217,70,239,0.3)] backdrop-blur-md">
-                    <Sparkles className="w-4 h-4 text-fuchsia-400" />
-                    <span className="text-xs font-mono tracking-[0.2em] text-fuchsia-400 uppercase font-black">AI SEO Agency Services</span>
-                </div>
-                
-                <h3 className="text-5xl md:text-7xl font-display font-bold text-white leading-tight tracking-tight">
-                    Old search is dying. <br/>
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 via-purple-400 to-blue-400">
-                        AI picks the winners.
+            {/* Deep glows */}
+            <div className="absolute inset-0 pointer-events-none overflow-hidden rounded-[40px]">
+                <div className="absolute -top-40 -right-40 w-[700px] h-[700px] bg-fuchsia-600/25 blur-[150px] rounded-full" />
+                <div className="absolute -bottom-40 -left-20 w-[500px] h-[500px] bg-violet-600/20 blur-[120px] rounded-full" />
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-[1px] bg-gradient-to-r from-transparent via-fuchsia-400/20 to-transparent" />
+                {/* Grid overlay */}
+                <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: "linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px)", backgroundSize: "40px 40px" }} />
+            </div>
+
+            <div className="relative z-10 px-10 md:px-20 pt-20 pb-16 text-center">
+                {/* Live badge */}
+                <motion.div
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ delay: 0.2 }}
+                    className="inline-flex items-center gap-2.5 px-5 py-2 rounded-full border border-fuchsia-500/40 bg-fuchsia-500/10 shadow-[0_0_40px_rgba(217,70,239,0.3)] mb-8"
+                >
+                    <span className="relative flex h-2 w-2">
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-fuchsia-400 opacity-75" />
+                        <span className="relative inline-flex rounded-full h-2 w-2 bg-fuchsia-400" />
                     </span>
-                </h3>
-                
-                <p className="text-gray-300 leading-relaxed text-xl max-w-3xl mx-auto font-light">
-                    Large language models are changing how people find and trust brands. Today, more than <strong className="text-white font-semibold">2 billion customers use AI</strong> to discover new products. If you aren't the default answer in ChatGPT, Perplexity, and Gemini—your competitor is.
-                </p>
-                
-                <div className="pt-6 flex flex-wrap justify-center gap-6 text-sm font-semibold text-gray-400">
-                    <div className="flex items-center gap-2 bg-white/5 px-4 py-2 rounded-xl border border-white/5">
-                        <Check className="w-5 h-5 text-green-400" /> 24/7 Expert Support
-                    </div>
-                    <div className="flex items-center gap-2 bg-white/5 px-4 py-2 rounded-xl border border-white/5">
-                        <Star className="w-5 h-5 text-yellow-400" /> Trusted by 300+ Brands
-                    </div>
-                    <div className="flex items-center gap-2 bg-white/5 px-4 py-2 rounded-xl border border-white/5">
-                        <TrendingUp className="w-5 h-5 text-blue-400" /> Maximum Visibility Growth
-                    </div>
-                </div>
-            </div>
+                    <span className="text-xs font-mono tracking-[0.25em] text-fuchsia-300 uppercase font-black">Fully Managed AI Visibility — Limited Spots</span>
+                </motion.div>
 
-            {/* The 3 Step Framework Grid */}
-            <div className="relative z-10">
-                <div className="text-center mb-10">
-                    <h4 className="text-2xl font-display font-bold text-white mb-2">A 3-Step Framework To Optimize For LLMs</h4>
-                    <p className="text-gray-400 text-sm">We mix classic SEO with content built explicitly for large language models.</p>
-                </div>
+                <motion.h3
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.3, duration: 0.8 }}
+                    className="text-5xl md:text-7xl lg:text-8xl font-display font-black text-white leading-[1.0] tracking-tighter mb-8"
+                >
+                    Right now,{" "}
+                    <span className="relative inline-block">
+                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-fuchsia-400 via-violet-300 to-blue-400">your competitors</span>
+                    </span>
+                    <br />are being recommended.
+                    <br />
+                    <span className="text-white/30">You are not.</span>
+                </motion.h3>
 
-                <div className="grid md:grid-cols-3 gap-6">
+                <motion.p
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.5 }}
+                    className="text-gray-300 text-xl md:text-2xl leading-relaxed max-w-3xl mx-auto mb-4"
+                >
+                    Every day someone asks ChatGPT, Perplexity, or Gemini for a recommendation in your category.{" "}
+                    <strong className="text-white font-bold">They get a name — and it isn&apos;t yours.</strong>
+                </motion.p>
+
+                <motion.p
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.6 }}
+                    className="text-gray-500 text-lg leading-relaxed max-w-2xl mx-auto mb-12"
+                >
+                    That sale is gone before your website ever loaded. Our fully managed service builds the exact signals AI models use to decide who to trust, cite, and recommend — then executes everything for you.
+                </motion.p>
+
+                {/* Trust pills */}
+                <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.7 }}
+                    className="flex flex-wrap justify-center gap-3"
+                >
                     {[
-                        { 
-                            num: "01",
-                            title: "Brand Audit", 
-                            desc: "We start by mapping your current AI visibility, analyzing how often you appear in LLMs answers. This gives us a precise roadmap of what needs to be fixed, improved, or created.", 
-                            icon: <Search className="w-8 h-8 text-blue-400" />, 
-                            bg: "from-blue-500/20 to-transparent", 
-                            border: "hover:border-blue-500/50 hover:shadow-[0_0_40px_rgba(59,130,246,0.3)]" 
-                        },
-                        { 
-                            num: "02",
-                            title: "AI-Optimized Content", 
-                            desc: "We produce content crafted specifically for AI models. We reinforce this with citation-worthy sources and high-authority mentions that help AI systems trust and reference your brand.", 
-                            icon: <Brain className="w-8 h-8 text-fuchsia-400" />, 
-                            bg: "from-fuchsia-500/20 to-transparent", 
-                            border: "hover:border-fuchsia-500/50 hover:shadow-[0_0_40px_rgba(217,70,239,0.3)]" 
-                        },
-                        { 
-                            num: "03",
-                            title: "Optimization & Tracking", 
-                            desc: "You get access to a custom AI visibility dashboard, weekly progress updates, and continuous optimization cycles. We monitor ranking shifts, citation changes, and new AI opportunities.", 
-                            icon: <Network className="w-8 h-8 text-teal-400" />, 
-                            bg: "from-teal-500/20 to-transparent", 
-                            border: "hover:border-teal-500/50 hover:shadow-[0_0_40px_rgba(45,212,191,0.3)]" 
-                        }
-                    ].map((step, i) => (
-                        <div 
-                            key={step.title} 
-                            className={clsx(
-                                "group bg-white/[0.03] backdrop-blur-xl border border-white/10 p-8 rounded-3xl transition-all duration-500 relative overflow-hidden",
-                                step.border
-                            )}
-                        >
-                            <div className={clsx("absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-[40px] rounded-full pointer-events-none", step.bg)} />
-                            
-                            <div className="text-4xl font-black text-white/5 absolute top-6 right-6 font-display pointer-events-none">{step.num}</div>
-                            
-                            <div className="w-16 h-16 rounded-2xl bg-black/50 border border-white/5 flex items-center justify-center mb-6 relative z-10 group-hover:scale-110 transition-transform duration-500">
-                                {step.icon}
+                        { icon: <ShieldCheck className="w-4 h-4" />, label: "NDA on Day One", color: "text-green-400 border-green-500/30 bg-green-500/10" },
+                        { icon: <Clock className="w-4 h-4" />, label: "Results in 6–8 Weeks", color: "text-blue-400 border-blue-500/30 bg-blue-500/10" },
+                        { icon: <Users className="w-4 h-4" />, label: "Dedicated Specialist", color: "text-fuchsia-400 border-fuchsia-500/30 bg-fuchsia-500/10" },
+                        { icon: <Globe className="w-4 h-4" />, label: "6+ AI Platforms", color: "text-violet-400 border-violet-500/30 bg-violet-500/10" },
+                        { icon: <Award className="w-4 h-4" />, label: "No Lock-In Contracts", color: "text-amber-400 border-amber-500/30 bg-amber-500/10" },
+                    ].map(({ icon, label, color }) => (
+                        <div key={label} className={clsx("flex items-center gap-2 border px-4 py-2.5 rounded-full text-sm font-semibold backdrop-blur-sm", color)}>
+                            {icon}{label}
+                        </div>
+                    ))}
+                </motion.div>
+            </div>
+        </motion.div>
+
+        {/* ── STAT STRIP ───────────────────────────────────────────────── */}
+        <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6"
+        >
+            {[
+                { stat: "2.5B", label: "ChatGPT prompts every day", sublabel: "Most go to your competitors", glow: "shadow-[inset_0_0_60px_rgba(239,68,68,0.08)]", border: "border-red-500/20", statColor: "text-red-400" },
+                { stat: "65%", label: "Google searches end in zero clicks", sublabel: "AI is eating search traffic", glow: "shadow-[inset_0_0_60px_rgba(249,115,22,0.08)]", border: "border-orange-500/20", statColor: "text-orange-400" },
+                { stat: "527%", label: "AI-referred traffic growth in 2025", sublabel: "Fastest growing channel", glow: "shadow-[inset_0_0_60px_rgba(234,179,8,0.08)]", border: "border-yellow-500/20", statColor: "text-yellow-400" },
+                { stat: "94%", label: "Executives increasing AEO spend", sublabel: "Your competitors already know", glow: "shadow-[inset_0_0_60px_rgba(217,70,239,0.08)]", border: "border-fuchsia-500/20", statColor: "text-fuchsia-400" },
+            ].map(({ stat, label, sublabel, glow, border, statColor }, i) => (
+                <motion.div
+                    key={stat}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.08 }}
+                    className={clsx("relative rounded-3xl border bg-black/50 backdrop-blur-xl p-6 overflow-hidden group hover:scale-[1.02] transition-transform duration-300", border, glow)}
+                >
+                    <div className={clsx("text-5xl md:text-6xl font-black font-display leading-none mb-2 tabular-nums", statColor)}>{stat}</div>
+                    <div className="text-white text-sm font-semibold leading-snug mb-1">{label}</div>
+                    <div className="text-gray-600 text-xs">{sublabel}</div>
+                </motion.div>
+            ))}
+        </motion.div>
+
+        {/* ── COST OF WAITING ──────────────────────────────────────────── */}
+        <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative rounded-[32px] border border-red-500/25 bg-gradient-to-br from-red-950/30 to-black/60 backdrop-blur-xl overflow-hidden mb-6 p-8 md:p-12"
+        >
+            <div className="absolute inset-0 pointer-events-none">
+                <div className="absolute -top-20 -left-20 w-[400px] h-[400px] bg-red-600/15 blur-[100px] rounded-full" />
+                <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-red-500/40 to-transparent" />
+            </div>
+            <div className="relative z-10 flex flex-col md:flex-row items-center gap-10">
+                <div className="md:w-3/5 space-y-5">
+                    <div className="flex items-center gap-2">
+                        <div className="w-8 h-8 rounded-full bg-red-500/20 border border-red-500/40 flex items-center justify-center">
+                            <AlertTriangle className="w-4 h-4 text-red-400" />
+                        </div>
+                        <span className="text-xs font-mono tracking-[0.2em] text-red-400 uppercase font-bold">The Real Cost of Waiting</span>
+                    </div>
+                    <h4 className="text-3xl md:text-4xl font-display font-bold text-white leading-tight">
+                        Every month you delay is a month your competitor cements their AI authority.
+                    </h4>
+                    <p className="text-gray-400 leading-relaxed text-lg">
+                        AI citations compound exactly like backlinks — brands that build citation authority now become exponentially harder to displace. The early mover window is still open. But not for long.
+                    </p>
+                    <div className="flex items-center gap-3 p-4 rounded-2xl bg-red-500/10 border border-red-500/20">
+                        <Flame className="w-5 h-5 text-red-400 shrink-0" />
+                        <p className="text-red-200 text-sm font-medium">
+                            <strong>The brands starting today</strong> will be the ones impossible to outrank in 12 months. This is the SEO gold rush moment — but for AI.
+                        </p>
+                    </div>
+                </div>
+                <div className="md:w-2/5 space-y-3">
+                    {[
+                        { label: "Without AI visibility", value: "Invisible to 2.5B daily AI users", bad: true },
+                        { label: "With 60 days of execution", value: "Cited across 3–6 AI platforms", bad: false },
+                        { label: "With 90-day compounding", value: "The brand AI recommends by default", bad: false },
+                    ].map(({ label, value, bad }) => (
+                        <div key={label} className={clsx(
+                            "flex items-center gap-4 p-4 rounded-2xl border",
+                            bad ? "bg-red-500/5 border-red-500/15" : "bg-green-500/5 border-green-500/15"
+                        )}>
+                            <div className={clsx("w-8 h-8 rounded-full border flex items-center justify-center shrink-0 text-sm font-black",
+                                bad ? "bg-red-500/20 border-red-500/30 text-red-400" : "bg-green-500/20 border-green-500/30 text-green-400"
+                            )}>
+                                {bad ? "✕" : "✓"}
                             </div>
-                            
-                            <h4 className="text-xl font-bold text-white mb-3 relative z-10">{step.title}</h4>
-                            <p className="text-gray-400 text-sm leading-relaxed relative z-10">{step.desc}</p>
+                            <div>
+                                <div className="text-gray-500 text-xs font-mono uppercase tracking-wider mb-0.5">{label}</div>
+                                <div className={clsx("font-bold text-sm", bad ? "text-red-300" : "text-green-300")}>{value}</div>
+                            </div>
                         </div>
                     ))}
                 </div>
             </div>
-            
-            {/* The 4 Pillars of Success */}
-            <div className="mt-12 pt-12 border-t border-white/5 relative z-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                 {[
-                     { title: "Visibility Growth", desc: "Grow your visibility in organic search and AI search simultaneously." },
-                     { title: "Content Optimization", desc: "Mix classic SEO with content built explicitly for large language models." },
-                     { title: "Competitor Benchmarking", desc: "Know exactly where you stand and what competitors are doing." },
-                     { title: "AI Sources Coverage", desc: "Appear in the websites, reviews, and directories AI models actively trust." },
-                 ].map((pillar) => (
-                    <div key={pillar.title} className="bg-black/20 border border-white/5 p-5 rounded-2xl hover:bg-white/5 transition-colors">
-                        <div className="flex items-center gap-2 mb-2">
-                            <Check className="w-4 h-4 text-green-400" />
-                            <h5 className="text-white font-bold text-sm">{pillar.title}</h5>
-                        </div>
-                        <p className="text-gray-500 text-xs leading-relaxed pl-6">{pillar.desc}</p>
-                    </div>
-                 ))}
-            </div>
-        </div>
+        </motion.div>
 
-        <div className="text-center mb-12">
-            <h3 className="text-3xl font-display font-bold text-white">Choose Your Managed Optimization Plan</h3>
-            <p className="text-gray-400 mt-4 text-lg">We handle the work so you don't have to. Cancel anytime.</p>
-        </div>
+        {/* ── WHO THIS IS FOR ───────────────────────────────────────────── */}
+        <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="grid md:grid-cols-2 gap-4 mb-6"
+        >
+            <div className="relative rounded-[28px] overflow-hidden group">
+                <div className="absolute inset-0 bg-gradient-to-br from-green-500/20 via-emerald-500/10 to-transparent rounded-[28px] p-[1px]">
+                    <div className="absolute inset-0 rounded-[28px] bg-[#050e09]" />
+                </div>
+                <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-green-400/50 to-transparent" />
+                <div className="absolute -top-10 -right-10 w-40 h-40 bg-green-500/10 blur-[60px] rounded-full" />
+                <div className="relative z-10 p-8">
+                    <div className="flex items-center gap-3 mb-6">
+                        <div className="w-10 h-10 rounded-2xl bg-green-500/20 border border-green-500/30 flex items-center justify-center">
+                            <Trophy className="w-5 h-5 text-green-400" />
+                        </div>
+                        <div>
+                            <div className="text-green-400 font-black text-sm uppercase tracking-wider">This Is Built For You</div>
+                            <div className="text-gray-600 text-xs">If any of these are true, keep reading</div>
+                        </div>
+                    </div>
+                    <div className="space-y-3">
+                        {[
+                            { text: "Being recommended wins your deals — not just being found", bold: "Being recommended" },
+                            { text: "Competitors are already showing up in AI results in your category", bold: "Competitors" },
+                            { text: "You want execution by experts, not another tool to manage", bold: "execution by experts" },
+                            { text: "You see the compounding ROI — AI authority built now is a moat", bold: "compounding ROI" },
+                            { text: "One AI-referred client/month easily covers the investment", bold: "One AI-referred client" },
+                        ].map(({ text, bold }) => (
+                            <div key={text} className="flex items-start gap-3 group/item">
+                                <div className="w-5 h-5 rounded-full bg-green-500/25 border border-green-400/40 flex items-center justify-center shrink-0 mt-0.5 group-hover/item:bg-green-500/40 transition-colors">
+                                    <Check className="w-3 h-3 text-green-400" strokeWidth={3} />
+                                </div>
+                                <span className="text-gray-300 text-sm leading-relaxed">
+                                    {text.split(bold).map((part, i, arr) => (
+                                        i < arr.length - 1 ? <span key={i}>{part}<strong className="text-white">{bold}</strong></span> : part
+                                    ))}
+                                </span>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </div>
+
+            <div className="relative rounded-[28px] overflow-hidden">
+                <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent rounded-[28px] p-[1px]">
+                    <div className="absolute inset-0 rounded-[28px] bg-[#09090f]" />
+                </div>
+                <div className="relative z-10 p-8">
+                    <div className="flex items-center gap-3 mb-6">
+                        <div className="w-10 h-10 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center">
+                            <Eye className="w-5 h-5 text-gray-500" />
+                        </div>
+                        <div>
+                            <div className="text-gray-500 font-black text-sm uppercase tracking-wider">Not Right For You If...</div>
+                            <div className="text-gray-700 text-xs">We&apos;d rather be honest upfront</div>
+                        </div>
+                    </div>
+                    <div className="space-y-3">
+                        {[
+                            "You expect overnight rankings — AI authority takes 6–12 weeks to build properly",
+                            "Your product or service isn't genuinely worth recommending",
+                            "You want to approve and rewrite every single deliverable",
+                            "You're not ready to invest at the level real AI market leadership requires",
+                        ].map((item) => (
+                            <div key={item} className="flex items-start gap-3">
+                                <div className="w-5 h-5 rounded-full bg-white/5 border border-white/10 flex items-center justify-center shrink-0 mt-0.5">
+                                    <span className="text-gray-600 text-[10px] font-black">✕</span>
+                                </div>
+                                <span className="text-gray-600 text-sm leading-relaxed">{item}</span>
+                            </div>
+                        ))}
+                    </div>
+                    <div className="mt-8 p-4 rounded-2xl bg-white/[0.03] border border-white/5">
+                        <p className="text-gray-500 text-xs leading-relaxed italic">
+                            &ldquo;We only take clients we know we can get results for. If that&apos;s not you yet — run the free audit, follow the roadmap, and come back when you&apos;re ready.&rdquo;
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </motion.div>
+
+        {/* ── METHODOLOGY ──────────────────────────────────────────────── */}
+        <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative rounded-[32px] border border-white/[0.08] bg-[#070712]/80 backdrop-blur-3xl overflow-hidden mb-6"
+        >
+            <div className="absolute inset-0 pointer-events-none">
+                <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-violet-500/30 to-transparent" />
+                <div className="absolute -bottom-20 -right-20 w-[500px] h-[500px] bg-blue-600/10 blur-[120px] rounded-full" />
+            </div>
+
+            <div className="relative z-10 p-10 md:p-14">
+                <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    className="text-center mb-14"
+                >
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-violet-500/30 bg-violet-500/10 mb-4">
+                        <Zap className="w-3 h-3 text-violet-400" />
+                        <span className="text-[10px] font-mono tracking-[0.25em] text-violet-400 uppercase font-bold">The Methodology</span>
+                    </div>
+                    <h4 className="text-3xl md:text-5xl font-display font-bold text-white tracking-tight mb-4">
+                        Not a black box.<br className="hidden md:block" />
+                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-blue-400"> Here&apos;s every move we make.</span>
+                    </h4>
+                    <p className="text-gray-500 max-w-xl mx-auto">Exact work. Real deliverables. Measurable outcomes — every single month.</p>
+                </motion.div>
+
+                <div className="relative">
+                    {/* Connecting line on desktop */}
+                    <div className="hidden md:block absolute top-[52px] left-[calc(16.66%-1px)] right-[calc(16.66%-1px)] h-[2px] bg-gradient-to-r from-blue-500/30 via-fuchsia-500/30 to-teal-500/30 z-0" />
+
+                    <div className="grid md:grid-cols-3 gap-6 relative z-10">
+                        {[
+                            {
+                                num: "01",
+                                icon: <Search className="w-6 h-6 text-blue-400" />,
+                                iconBg: "bg-blue-500/15 border-blue-500/30",
+                                glow: "rgba(59,130,246,0.15)",
+                                border: "hover:border-blue-500/50",
+                                shadow: "hover:shadow-[0_20px_60px_-10px_rgba(59,130,246,0.3)]",
+                                accent: "from-blue-500 to-blue-600",
+                                title: "Deep AI Visibility Audit",
+                                tagline: "Week 1–2",
+                                points: [
+                                    "Map your citations across 6 major AI platforms",
+                                    "Benchmark every competitor in your category",
+                                    "Pinpoint exact prompts where you're losing deals",
+                                    "Deliver a gap report showing precisely what to build",
+                                ],
+                            },
+                            {
+                                num: "02",
+                                icon: <Brain className="w-6 h-6 text-fuchsia-400" />,
+                                iconBg: "bg-fuchsia-500/15 border-fuchsia-500/30",
+                                glow: "rgba(217,70,239,0.15)",
+                                border: "hover:border-fuchsia-500/50",
+                                shadow: "hover:shadow-[0_20px_60px_-10px_rgba(217,70,239,0.3)]",
+                                accent: "from-fuchsia-500 to-purple-600",
+                                title: "Citation & Authority Building",
+                                tagline: "Month 1–3",
+                                points: [
+                                    "Publish answer-first content LLMs actively retrieve",
+                                    "Place your brand in publications AI models train on",
+                                    "Build Reddit presence in communities ChatGPT cites",
+                                    "List you on every high-authority directory AI models trust",
+                                ],
+                            },
+                            {
+                                num: "03",
+                                icon: <TrendingUp className="w-6 h-6 text-teal-400" />,
+                                iconBg: "bg-teal-500/15 border-teal-500/30",
+                                glow: "rgba(45,212,191,0.15)",
+                                border: "hover:border-teal-500/50",
+                                shadow: "hover:shadow-[0_20px_60px_-10px_rgba(45,212,191,0.3)]",
+                                accent: "from-teal-500 to-emerald-500",
+                                title: "Track, Report & Compound",
+                                tagline: "Ongoing",
+                                points: [
+                                    "Weekly AI citation tracking across all platforms",
+                                    "Monthly KPI reports with exact score movement",
+                                    "Competitor alerts — you know instantly if they move",
+                                    "New prompt testing to find emerging opportunities",
+                                ],
+                            },
+                        ].map((step, i) => (
+                            <motion.div
+                                key={step.title}
+                                initial={{ opacity: 0, y: 30 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ delay: i * 0.12 }}
+                                className={clsx(
+                                    "group relative bg-white/[0.03] border border-white/[0.08] rounded-3xl overflow-hidden transition-all duration-500 cursor-default",
+                                    step.border, step.shadow
+                                )}
+                            >
+                                {/* Gradient top bar */}
+                                <div className={clsx("h-[3px] w-full bg-gradient-to-r", step.accent)} />
+
+                                <div className="p-7">
+                                    {/* Step header */}
+                                    <div className="flex items-center justify-between mb-6">
+                                        <div className={clsx("w-12 h-12 rounded-2xl border flex items-center justify-center transition-all duration-500 group-hover:scale-110 group-hover:shadow-[0_0_20px_var(--glow)]", step.iconBg)}
+                                            style={{ "--glow": step.glow } as React.CSSProperties}>
+                                            {step.icon}
+                                        </div>
+                                        <div className="text-right">
+                                            <div className="text-5xl font-black text-white/[0.06] font-display leading-none">{step.num}</div>
+                                            <div className="text-[10px] font-mono text-gray-600 uppercase tracking-widest -mt-1">{step.tagline}</div>
+                                        </div>
+                                    </div>
+
+                                    <h4 className="text-lg font-bold text-white mb-4 leading-snug">{step.title}</h4>
+
+                                    <ul className="space-y-2.5">
+                                        {step.points.map((p) => (
+                                            <li key={p} className="flex items-start gap-3 text-sm text-gray-500 leading-relaxed group-hover:text-gray-400 transition-colors">
+                                                <div className={clsx("w-1 h-1 rounded-full shrink-0 mt-2 opacity-60 group-hover:opacity-100 transition-opacity",
+                                                    step.num === "01" && "bg-blue-400",
+                                                    step.num === "02" && "bg-fuchsia-400",
+                                                    step.num === "03" && "bg-teal-400",
+                                                )} />
+                                                {p}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            </motion.div>
+                        ))}
+                    </div>
+                </div>
+            </div>
+        </motion.div>
+
+        {/* ── RESULTS ───────────────────────────────────────────────────── */}
+        <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative rounded-[32px] overflow-hidden mb-6"
+        >
+            <div className="absolute inset-0 bg-gradient-to-br from-violet-900/30 via-[#07060f] to-indigo-900/20 rounded-[32px] border border-violet-500/15" />
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[250px] bg-violet-500/15 blur-[100px] rounded-full pointer-events-none" />
+            <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-violet-400/40 to-transparent" />
+
+            <div className="relative z-10 p-10 md:p-14">
+                <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    className="text-center mb-12"
+                >
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-violet-500/30 bg-violet-500/10 mb-4">
+                        <Sparkles className="w-3 h-3 text-violet-400" />
+                        <span className="text-[10px] font-mono tracking-[0.25em] text-violet-400 uppercase font-bold">Proof It Works</span>
+                    </div>
+                    <h4 className="text-3xl md:text-5xl font-display font-bold text-white tracking-tight">
+                        What clients see after 60–90 days.
+                    </h4>
+                </motion.div>
+
+                <div className="grid md:grid-cols-3 gap-5">
+                    {[
+                        {
+                            metric: "0 → 14",
+                            unit: "AI Citations",
+                            platform: "ChatGPT + Perplexity",
+                            timeframe: "6 weeks",
+                            quote: "We went from completely invisible to showing up in 14 target queries. The Beast Mode report showed us exactly where to focus — we didn't waste a single hour.",
+                            name: "Marcus W.",
+                            role: "SaaS Founder",
+                            stars: 5,
+                            gradientFrom: "from-cyan-500",
+                            gradientTo: "to-blue-600",
+                            border: "border-cyan-500/25",
+                            glow: "group-hover:shadow-[0_20px_60px_-10px_rgba(6,182,212,0.25)]",
+                            metricColor: "text-cyan-400",
+                        },
+                        {
+                            metric: "#1",
+                            unit: "Cited Brand",
+                            platform: "Across 3 AI Platforms",
+                            timeframe: "10 weeks",
+                            quote: "Our competitors were being recommended constantly while we were invisible. After the 90-day roadmap, we're the top cited brand in our category.",
+                            name: "Priya S.",
+                            role: "Head of Growth",
+                            stars: 5,
+                            gradientFrom: "from-violet-500",
+                            gradientTo: "to-fuchsia-600",
+                            border: "border-violet-500/25",
+                            glow: "group-hover:shadow-[0_20px_60px_-10px_rgba(139,92,246,0.25)]",
+                            metricColor: "text-violet-400",
+                        },
+                        {
+                            metric: "12% → 61%",
+                            unit: "AI Visibility Score",
+                            platform: "Cross-Platform",
+                            timeframe: "8 weeks",
+                            quote: "I had no idea we sat at 12% while our top competitor was at 78%. The gap analysis made the ROI case before we even started.",
+                            name: "James O.",
+                            role: "CMO, Legal Group",
+                            stars: 5,
+                            gradientFrom: "from-emerald-500",
+                            gradientTo: "to-teal-600",
+                            border: "border-emerald-500/25",
+                            glow: "group-hover:shadow-[0_20px_60px_-10px_rgba(16,185,129,0.25)]",
+                            metricColor: "text-emerald-400",
+                        },
+                    ].map((r, i) => (
+                        <motion.div
+                            key={r.metric}
+                            initial={{ opacity: 0, y: 30 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            transition={{ delay: i * 0.1 }}
+                            className={clsx("group relative bg-black/40 border rounded-3xl overflow-hidden flex flex-col transition-all duration-500", r.border, r.glow)}
+                        >
+                            {/* Gradient top accent */}
+                            <div className={clsx("h-[3px] w-full bg-gradient-to-r", r.gradientFrom, r.gradientTo)} />
+
+                            <div className="p-7 flex flex-col flex-1 gap-5">
+                                {/* Big metric */}
+                                <div>
+                                    <div className={clsx("text-4xl md:text-5xl font-black font-display leading-none tabular-nums", r.metricColor)}>
+                                        {r.metric}
+                                    </div>
+                                    <div className="text-white font-bold mt-1">{r.unit}</div>
+                                    <div className="flex items-center gap-2 mt-1.5">
+                                        <span className="text-gray-600 text-xs font-mono">{r.platform}</span>
+                                        <span className="text-gray-700 text-xs">·</span>
+                                        <span className="text-gray-600 text-xs font-mono">{r.timeframe}</span>
+                                    </div>
+                                </div>
+
+                                {/* Stars */}
+                                <div className="flex gap-0.5">
+                                    {Array.from({ length: r.stars }).map((_, i) => (
+                                        <svg key={i} className="w-4 h-4 text-amber-400 fill-amber-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+                                    ))}
+                                </div>
+
+                                <p className="text-gray-400 text-sm leading-relaxed flex-1 italic">&ldquo;{r.quote}&rdquo;</p>
+
+                                <div className="flex items-center gap-3 pt-4 border-t border-white/[0.06]">
+                                    <div className={clsx("w-9 h-9 rounded-full bg-gradient-to-br flex items-center justify-center text-white text-xs font-black", r.gradientFrom, r.gradientTo)}>
+                                        {r.name.split(" ").map(n => n[0]).join("")}
+                                    </div>
+                                    <div>
+                                        <div className="text-white text-sm font-bold">{r.name}</div>
+                                        <div className="text-gray-600 text-xs">{r.role}</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </motion.div>
+                    ))}
+                </div>
+            </div>
+        </motion.div>
+
+        {/* ── RISK REVERSAL ─────────────────────────────────────────────── */}
+        <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative rounded-[32px] border border-white/[0.07] bg-black/50 backdrop-blur-3xl overflow-hidden mb-8"
+        >
+            <div className="absolute inset-0 pointer-events-none">
+                <div className="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-white/15 to-transparent" />
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-indigo-600/5 blur-[100px] rounded-full" />
+            </div>
+
+            <div className="relative z-10 p-10 md:p-14">
+                <motion.div
+                    initial={{ opacity: 0, y: 10 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    className="text-center mb-12"
+                >
+                    <h4 className="text-3xl md:text-4xl font-display font-bold text-white mb-3">
+                        Every reason to hesitate — <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-teal-400">removed.</span>
+                    </h4>
+                    <p className="text-gray-500 max-w-xl mx-auto">We built this service for clients who have been burned by agencies before. Here&apos;s what makes this different.</p>
+                </motion.div>
+
+                <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    {[
+                        {
+                            icon: <ShieldCheck className="w-6 h-6" />,
+                            iconBg: "bg-green-500/15 border-green-500/30 text-green-400",
+                            glow: "group-hover:shadow-[0_0_30px_rgba(34,197,94,0.15)]",
+                            border: "group-hover:border-green-500/30",
+                            title: "NDA on Day One",
+                            desc: "Every engagement starts with a mutual NDA. Your strategy, data, and business details are fully protected from day one.",
+                        },
+                        {
+                            icon: <DollarSign className="w-6 h-6" />,
+                            iconBg: "bg-blue-500/15 border-blue-500/30 text-blue-400",
+                            glow: "group-hover:shadow-[0_0_30px_rgba(59,130,246,0.15)]",
+                            border: "group-hover:border-blue-500/30",
+                            title: "ROI Is Obvious",
+                            desc: "For most clients, one new AI-referred customer per month covers the entire retainer. Everything beyond that is profit.",
+                        },
+                        {
+                            icon: <Award className="w-6 h-6" />,
+                            iconBg: "bg-fuchsia-500/15 border-fuchsia-500/30 text-fuchsia-400",
+                            glow: "group-hover:shadow-[0_0_30px_rgba(217,70,239,0.15)]",
+                            border: "group-hover:border-fuchsia-500/30",
+                            title: "No Lock-In",
+                            desc: "Month-to-month by default. We retain clients with results, not contracts. Cancel anytime — no penalties.",
+                        },
+                        {
+                            icon: <Bot className="w-6 h-6" />,
+                            iconBg: "bg-violet-500/15 border-violet-500/30 text-violet-400",
+                            glow: "group-hover:shadow-[0_0_30px_rgba(139,92,246,0.15)]",
+                            border: "group-hover:border-violet-500/30",
+                            title: "Humans Execute",
+                            desc: "A dedicated AI SEO specialist owns your account. Not a bot, not a template — real strategy, real execution.",
+                        },
+                    ].map(({ icon, iconBg, glow, border, title, desc }) => (
+                        <div key={title} className={clsx(
+                            "group relative bg-white/[0.025] border border-white/[0.06] rounded-2xl p-6 transition-all duration-500 space-y-4",
+                            glow, border
+                        )}>
+                            <div className={clsx("w-12 h-12 rounded-xl border flex items-center justify-center transition-transform duration-500 group-hover:scale-110", iconBg)}>
+                                {icon}
+                            </div>
+                            <div>
+                                <h5 className="text-white font-bold text-sm mb-2">{title}</h5>
+                                <p className="text-gray-500 text-xs leading-relaxed">{desc}</p>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        </motion.div>
+
+        {/* ── URGENCY + PLAN HEADING ────────────────────────────────────── */}
+        <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="text-center mb-12 space-y-4"
+        >
+            <div className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-amber-500/30 bg-amber-500/10 shadow-[0_0_30px_rgba(245,158,11,0.15)]">
+                <Flame className="w-4 h-4 text-amber-400" />
+                <span className="text-sm font-bold text-amber-300">Early Access — Limited Spots Available This Month</span>
+            </div>
+            <h3 className="text-4xl md:text-5xl font-display font-bold text-white">Choose Your Level of AI Dominance</h3>
+            <p className="text-gray-500 text-lg max-w-lg mx-auto">All plans are fully managed. You approve the strategy — we handle every deliverable.</p>
+        </motion.div>
     </motion.div>
 );
-
-// We need a tiny custom Star component since we didn't import it at the top
-const Star = ({ className }: { className?: string }) => (
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className={className}>
-    <path fillRule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clipRule="evenodd" />
-  </svg>
-)
 
 export function Pricing() {
     const [isManaged, setIsManaged] = useState(false);

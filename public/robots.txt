@@ -4,4 +4,26 @@ Allow: /
 # Block internal API routes from indexing
 Disallow: /api/
 
-Sitemap: https://advertisegpt.ai/sitemap.xml
+# Explicitly allow major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Googlebot-Extended)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://advertsgpt.com/sitemap.xml
