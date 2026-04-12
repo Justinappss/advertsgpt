@@ -238,7 +238,7 @@ async function queryGemini(companyName: string, domain: string, productsServices
 
     try {
         const query = `Provide a professional overview of the company "${companyName}". Describe its role and industry. If you have no information about them, reply exactly with "Unknown brand".`;
-        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`, {
+        const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ contents: [{ parts: [{ text: query }] }] }),
