@@ -323,6 +323,15 @@ export function AEOGraderTool() {
                 const simulatedResult = generateSimulatedAnalysis(formData);
                 setResult(simulatedResult);
             }
+
+            // Add to Whop community as free member (fire and forget)
+            if (formData.email) {
+                fetch("/api/add-member", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ email: formData.email }),
+                }).catch(() => {}); // never block the user
+            }
         } catch (error) {
             console.error("Analysis error:", error);
             const simulatedResult = generateSimulatedAnalysis(formData);
