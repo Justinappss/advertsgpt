@@ -43,6 +43,15 @@ const posts = [
         tag: "Strategy",
         tagColor: "text-emerald-400 border-emerald-500/30 bg-emerald-500/5",
     },
+    {
+        slug: "how-to-rank-in-google-ai-overviews",
+        title: "How to Rank in Google AI Overviews: 7 Strategies for 2026",
+        description: "Google AI Overviews appear in over 25% of searches and sit above every organic result. Here's the exact playbook to get your brand cited at position zero in Google's AI-generated answers.",
+        date: "April 15, 2026",
+        readTime: "9 min read",
+        tag: "Google AI Overviews",
+        tagColor: "text-amber-400 border-amber-500/30 bg-amber-500/5",
+    },
 ];
 
 export default function BlogIndex() {

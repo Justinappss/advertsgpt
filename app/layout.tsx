@@ -35,17 +35,17 @@ export const metadata: Metadata = {
     "Generative AI Marketing", "AEO Grader", "AI Visibility Score", "AdvertiseGPT"
   ],
   openGraph: {
-    title: "AdvertiseGPT | Rank on ChatGPT, Perplexity & Gemini",
-    description: "The world's #1 GEO & AEO agency. We get your brand cited by AI assistants. Free AI Visibility Audit — results in minutes.",
+    title: "Is Your Business Invisible to AI Search? | AdvertiseGPT",
+    description: "When customers ask ChatGPT, Perplexity or Gemini for recommendations in your industry, is your brand in the answer? Free audit shows you in 60 seconds.",
     url: "https://advertsgpt.com",
     siteName: "AdvertiseGPT",
     type: "website",
-    images: [{ url: "https://advertsgpt.com/opengraph-image", width: 1200, height: 630, alt: "AdvertiseGPT — GEO & AEO Agency" }],
+    images: [{ url: "https://advertsgpt.com/opengraph-image", width: 1200, height: 630, alt: "AdvertiseGPT — Free AI Visibility Audit" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AdvertiseGPT | Rank on ChatGPT, Perplexity & Gemini",
-    description: "The world's #1 GEO & AEO agency. Get your brand cited by AI assistants. Free AI Visibility Audit.",
+    title: "Is Your Business Invisible to AI Search? | AdvertiseGPT",
+    description: "When customers ask ChatGPT, Perplexity or Gemini for recommendations in your industry, is your brand in the answer? Free audit shows you in 60 seconds.",
     images: ["https://advertsgpt.com/opengraph-image"],
   },
   robots: {
