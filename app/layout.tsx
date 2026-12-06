@@ -24,6 +24,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://advertsgpt.com"),
   title: "AdvertsGPT | Claude set-up for UK small businesses",
   description: "AdvertsGPT sets up Claude for UK small businesses, with optional help to be found on Google and in AI answers, and trade bots. Fixed price, agreed in writing. No hourly billing.",
   keywords: [
