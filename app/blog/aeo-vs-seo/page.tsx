@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ArticleSchema } from "@/components/ui/ArticleSchema";
 
 export const metadata: Metadata = {
-    title: "AEO vs SEO: What's the Difference and Why Both Matter in 2026 | AdvertiseGPT",
-    description: "SEO gets you to page one of Google. AEO gets you cited by AI. With 40% of search traffic shifting to AI platforms, here's why you need both in 2026.",
+    title: "AEO vs SEO: What's the Difference and Why Both Matter in 2026 | AdvertsGPT",
+    description: "SEO gets you to page one of Google. AEO gets you cited by AI. Here is how the two jobs differ, without a promise about traffic share.",
     alternates: { canonical: "https://advertsgpt.com/blog/aeo-vs-seo" },
 };
 
@@ -19,7 +19,7 @@ const FAQS = [
     },
     {
         question: "How much search traffic is shifting to AI platforms?",
-        answer: "Industry estimates suggest 35–40% of informational search queries are now answered by AI engines rather than traditional search result clicks, with the trend accelerating. ChatGPT processes 2.5 billion prompts per day (OpenAI, 2025), while Google processes 8.5 billion searches per day. Brands without an AEO strategy are missing a fast-growing share of buyer intent."
+        answer: "SEO is about being found on Google. AEO is about being mentioned when someone asks an AI. Both can matter. This guide does not promise a share of traffic or a ranking."
     },
     {
         question: "What content format works best for AEO?",
@@ -36,7 +36,7 @@ export default function AEOvsSEO() {
         <main className="min-h-screen bg-[#050505] text-white">
             <ArticleSchema
                 headline="AEO vs SEO: What's the Difference and Why Both Matter in 2026"
-                description="SEO gets you to page one of Google. AEO gets you cited by AI. With 40% of search traffic shifting to AI platforms, here's why you need both in 2026."
+                description="SEO gets you to page one of Google. AEO gets you cited by AI. Here is how the two jobs differ, without a promise about traffic share."
                 url="https://advertsgpt.com/blog/aeo-vs-seo"
                 datePublished="2026-04-01"
                 dateModified="2026-04-07"
@@ -67,7 +67,7 @@ export default function AEOvsSEO() {
                         <div className="flex items-center gap-2 flex-wrap">
                             <span className="text-sm text-white font-semibold">Justin Pirrie</span>
                             <span className="text-gray-600 text-xs">·</span>
-                            <span className="text-xs text-gray-400">Founder &amp; CEO, AdvertiseGPT</span>
+                            <span className="text-xs text-gray-400">Founder, AdvertsGPT</span>
                             <span className="text-gray-600 text-xs">·</span>
                             <a href="https://www.linkedin.com/in/justin-pirrie/" target="_blank" rel="noopener noreferrer" className="text-xs text-emerald-400 hover:underline">LinkedIn</a>
                         </div>
@@ -76,7 +76,7 @@ export default function AEOvsSEO() {
                 </div>
 
                 <p className="text-gray-400 text-lg leading-relaxed mb-8 border-l-2 border-emerald-500/40 pl-6">
-                    Google still processes 8.5 billion searches per day <span className="text-gray-600 text-sm">(Statista, 2025)</span>. ChatGPT processes 2.5 billion prompts <span className="text-gray-600 text-sm">(OpenAI, 2025)</span>. You need to be found on both. Here&apos;s how the strategies differ — and how they work together.
+                    People still search Google, and they also ask AI tools. This guide explains how those two jobs differ. It does not promise a share of traffic.
                 </p>
 
                 {/* TL;DR box */}
@@ -84,7 +84,7 @@ export default function AEOvsSEO() {
                     <p className="text-emerald-400 font-bold text-sm uppercase tracking-widest mb-3">TL;DR</p>
                     <ul className="space-y-2 text-sm text-gray-300">
                         <li className="flex gap-2"><span className="text-emerald-400 shrink-0">→</span> SEO = rank in Google&apos;s list of links. AEO = get cited by AI as the answer.</li>
-                        <li className="flex gap-2"><span className="text-emerald-400 shrink-0">→</span> 35–40% of informational queries are now answered by AI without a click</li>
+                        <li className="flex gap-2"><span className="text-emerald-400 shrink-0">→</span> Some questions are now answered inside an AI tool, before a click</li>
                         <li className="flex gap-2"><span className="text-emerald-400 shrink-0">→</span> SEO and AEO reinforce each other — the same authoritative links that help Google also help AI engines</li>
                         <li className="flex gap-2"><span className="text-emerald-400 shrink-0">→</span> Answer-first content wins both AEO citations AND Google featured snippets</li>
                         <li className="flex gap-2"><span className="text-emerald-400 shrink-0">→</span> You can&apos;t measure AEO with Google Analytics — it requires dedicated AI visibility tracking</li>
@@ -187,7 +187,7 @@ export default function AEOvsSEO() {
                     <p className="text-xs text-gray-500 uppercase tracking-widest mb-3">Related Reading</p>
                     <div className="space-y-2">
                         <Link href="/blog/what-is-geo-optimization" className="block text-sm text-emerald-400 hover:underline">→ What Is GEO? The Complete Guide to Generative Engine Optimization</Link>
-                        <Link href="/blog/how-to-rank-in-chatgpt" className="block text-sm text-emerald-400 hover:underline">→ How to Rank in ChatGPT: 7 Proven Strategies for 2026</Link>
+                        <Link href="/blog/how-to-rank-in-chatgpt" className="block text-sm text-emerald-400 hover:underline">→ How to Rank in ChatGPT: practical steps for 2026</Link>
                     </div>
                 </div>
 

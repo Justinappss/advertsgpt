@@ -409,7 +409,7 @@ export function ResultsContent() {
             <nav className="relative z-50 px-6 py-6 border-b border-white/5">
                 <div className="max-w-7xl mx-auto flex items-center justify-between">
                     <a href="/" className="text-xl font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-                        AdvertiseGPT
+                        AdvertsGPT
                     </a>
                     <a href="/grader" className="text-sm text-primary hover:text-primary/80 transition-colors font-mono">
                         ← Grade Another Brand

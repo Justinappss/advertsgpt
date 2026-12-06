@@ -165,7 +165,7 @@ export async function POST(request: NextRequest) {
 
         try {
             const response = await fetch(url, {
-                headers: { "User-Agent": "Mozilla/5.0 (compatible; AdvertiseGPT-Bot/1.0)" },
+                headers: { "User-Agent": "Mozilla/5.0 (compatible; AdvertsGPT-Bot/1.0)" },
             });
             html = await response.text();
         } catch (fetchError) {
