@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "Privacy Policy | AdvertsGPT",
-    description: "AdvertsGPT Privacy Policy — how we collect, use, and protect your data.",
+    title: "Privacy Policy | AdvertiseGPT",
+    description: "AdvertiseGPT Privacy Policy — how we collect, use, and protect your data.",
 };
 
 export default function PrivacyPolicy() {
@@ -11,7 +11,7 @@ export default function PrivacyPolicy() {
         <main className="min-h-screen bg-[#050505] text-white">
             <div className="container mx-auto px-6 max-w-3xl py-24">
                 <div className="mb-12">
-                    <Link href="/" className="text-primary text-sm hover:underline">← Back to AdvertsGPT</Link>
+                    <Link href="/" className="text-primary text-sm hover:underline">← Back to AdvertiseGPT</Link>
                 </div>
 
                 <h1 className="text-4xl font-display font-bold mb-4">Privacy Policy</h1>
@@ -21,7 +21,7 @@ export default function PrivacyPolicy() {
 
                     <section>
                         <h2 className="text-xl font-bold text-white mb-3">1. Who We Are</h2>
-                        <p>AdvertsGPT (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) is an independent consultancy that sets up Claude for small businesses, offers help to be found on Google and in AI answers, and installs trade bots. AdvertsGPT is not affiliated with Anthropic. You can contact us at <a href="mailto:hello@advertsgpt.com" className="text-primary hover:underline">hello@advertsgpt.com</a>.</p>
+                        <p>AdvertiseGPT (&quot;we&quot;, &quot;us&quot;, &quot;our&quot;) is a Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) service operated by AdvertiseGPT AI. We help brands improve their visibility across AI platforms including ChatGPT, Perplexity, Gemini, and Claude. You can contact us at <a href="mailto:hello@advertsgpt.com" className="text-primary hover:underline">hello@advertsgpt.com</a>.</p>
                     </section>
 
                     <section>

@@ -1,10 +1,11 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
-import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Send, Sparkles } from "lucide-react";
-import { DesktopSpline } from "../visual/DesktopSpline";
+import dynamic from "next/dynamic";
+
+const Spline = dynamic(() => import("@splinetool/react-spline"), { ssr: false });
 
 interface Message {
   role: "user" | "assistant";
@@ -14,7 +15,7 @@ interface Message {
 const WELCOME_MESSAGE: Message = {
   role: "assistant",
   content:
-    "I'm Cyclops. Ask me about Claude set-up, the fixed prices, or the trade bots.",
+    "I'm Cyclops — AdvertiseGPT's intelligence layer. Ask me anything about AI visibility, GEO, pricing, or how the platform works.",
 };
 
 function CyclopsEyeSVG({ size = 24, className = "" }: { size?: number; className?: string }) {
@@ -32,7 +33,6 @@ function CyclopsEyeSVG({ size = 24, className = "" }: { size?: number; className
 }
 
 export function CyclopsChat() {
-  const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [robotLoaded, setRobotLoaded] = useState(false);
   const [messages, setMessages] = useState<Message[]>([WELCOME_MESSAGE]);
@@ -137,12 +137,10 @@ export function CyclopsChat() {
     }
   }
 
-  if (pathname === "/") return null;
-
   return (
     <>
       {/* ── Robot Toggle Button ── */}
-      <div className="fixed bottom-4 right-4 z-50 md:bottom-6 md:right-6">
+      <div className="fixed bottom-6 right-6 z-50">
         <motion.div
           className="relative cursor-pointer"
           whileHover={{ scale: 1.05 }}
@@ -150,12 +148,12 @@ export function CyclopsChat() {
           onClick={() => setIsOpen((p) => !p)}
         >
           {/* Gradient border ring */}
-          <div className="h-16 w-16 rounded-2xl bg-gradient-to-br from-primary via-secondary to-accent p-[1.5px] shadow-[0_0_32px_rgba(0,240,255,0.3),0_0_64px_rgba(112,0,255,0.15)] md:h-24 md:w-24">
+          <div className="w-24 h-24 rounded-2xl bg-gradient-to-br from-primary via-secondary to-accent p-[1.5px] shadow-[0_0_32px_rgba(0,240,255,0.3),0_0_64px_rgba(112,0,255,0.15)]">
             <div className="w-full h-full rounded-[14px] bg-[#06080f] overflow-hidden relative">
 
               {/* Spline robot — pointer-events none so button captures clicks */}
               <div className="absolute inset-0" style={{ pointerEvents: "none" }}>
-                <DesktopSpline
+                <Spline
                   scene="https://prod.spline.design/51O2kaPJPl5FeZEr/scene.splinecode"
                   onLoad={() => setRobotLoaded(true)}
                   style={{ width: "100%", height: "100%" }}
@@ -251,7 +249,7 @@ export function CyclopsChat() {
                   <div className="relative">
                     <p className="text-base font-display font-bold text-white tracking-widest uppercase">Cyclops</p>
                     <p className="text-[11px] text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary font-mono tracking-[0.15em] uppercase font-bold">
-                      AdvertsGPT Intelligence
+                      AdvertiseGPT Intelligence
                     </p>
                   </div>
 
@@ -316,7 +314,7 @@ export function CyclopsChat() {
                       onChange={(e) => setInput(e.target.value)}
                       onKeyDown={handleKeyDown}
                       disabled={isStreaming}
-                      placeholder="Ask about AdvertsGPT..."
+                      placeholder="Ask about AdvertiseGPT..."
                       className="flex-1 bg-transparent text-sm text-white placeholder-gray-600 outline-none disabled:opacity-40 font-light"
                     />
                     <motion.button
@@ -330,7 +328,7 @@ export function CyclopsChat() {
                     </motion.button>
                   </div>
                   <p className="text-[10px] text-white/15 text-center mt-2.5 font-mono tracking-[0.1em] uppercase">
-                    Cyclops · AdvertsGPT Intelligence
+                    Cyclops · AdvertiseGPT Intelligence
                   </p>
                 </div>
 

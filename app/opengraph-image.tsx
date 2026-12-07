@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "AdvertsGPT — Claude set-up for UK small businesses";
+export const alt = "AdvertiseGPT — Free AI Visibility Audit";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -61,23 +61,25 @@ export default function OGImage() {
 
                     {/* Main headline */}
                     <div style={{ display: "flex", flexDirection: "column", marginBottom: 24 }}>
-                        <span style={{ fontSize: 54, fontWeight: 900, color: "#ffffff", lineHeight: 1.08, letterSpacing: "-2px" }}>
-                            Claude, set up for
+                        <span style={{ fontSize: 58, fontWeight: 900, color: "#ffffff", lineHeight: 1.08, letterSpacing: "-2px" }}>
+                            When customers ask
                         </span>
-                        <span style={{ fontSize: 54, fontWeight: 900, color: "#ffffff", lineHeight: 1.08, letterSpacing: "-2px" }}>
-                            your UK business.
+                        <span style={{ fontSize: 58, fontWeight: 900, color: "#ffffff", lineHeight: 1.08, letterSpacing: "-2px" }}>
+                            AI about your industry,
                         </span>
                         <span style={{
-                            fontSize: 32, fontWeight: 700, lineHeight: 1.2, letterSpacing: "-0.5px",
-                            color: "#00f0ff", marginTop: 8,
+                            fontSize: 58, fontWeight: 900, lineHeight: 1.08, letterSpacing: "-2px",
+                            background: "linear-gradient(90deg, #00f0ff 0%, #7000ff 100%)",
+                            WebkitBackgroundClip: "text",
+                            color: "transparent",
                         }}>
-                            Fixed price, agreed in writing.
+                            do they find you?
                         </span>
                     </div>
 
                     {/* Subtext */}
                     <p style={{ fontSize: 20, color: "#9ca3af", lineHeight: 1.5, margin: 0, marginBottom: 40, maxWidth: 480 }}>
-                        Set-up, search visibility, and trade bots for small businesses. Prices in pounds.
+                        Free AI visibility audit — see your score across ChatGPT, Perplexity, Gemini &amp; Claude in 60 seconds.
                     </p>
 
                     {/* CTA pill */}

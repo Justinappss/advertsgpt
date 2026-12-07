@@ -3,14 +3,14 @@ import Link from "next/link";
 import { ArticleSchema } from "@/components/ui/ArticleSchema";
 
 export const metadata: Metadata = {
-    title: "How to Get Your Brand Cited by Perplexity AI: The Complete 2026 Guide | AdvertsGPT",
-    description: "How Perplexity cites sources, and practical steps for a small business that wants to be mentioned.",
+    title: "How to Get Your Brand Cited by Perplexity AI: The Complete 2026 Guide | AdvertiseGPT",
+    description: "Perplexity AI has the highest citation rate of any AI search engine. Here's the exact strategy to get your brand cited and recommended in Perplexity answers in 2026.",
     alternates: { canonical: "https://advertsgpt.com/blog/how-to-get-cited-by-perplexity" },
 };
 
 const FAQS = [
     {
-        question: "Why do citations matter on Perplexity?",
+        question: "Why does Perplexity AI have the highest citation rate for brands?",
         answer: "Perplexity AI uses real-time web retrieval (RAG — Retrieval Augmented Generation) for almost every query, unlike ChatGPT which relies heavily on training data. This means fresh, well-structured content published today can appear in Perplexity answers within days — not months. It also explicitly shows numbered source citations, making brand mentions highly visible to users."
     },
     {
@@ -36,7 +36,7 @@ export default function HowToGetCitedByPerplexity() {
         <main className="min-h-screen bg-[#050505] text-white">
             <ArticleSchema
                 headline="How to Get Your Brand Cited by Perplexity AI: The Complete 2026 Guide"
-                description="How Perplexity cites sources, and practical steps for a small business that wants to be mentioned."
+                description="Perplexity AI has the highest citation rate of any AI search engine. Here's the exact strategy to get your brand cited and recommended in Perplexity answers in 2026."
                 url="https://advertsgpt.com/blog/how-to-get-cited-by-perplexity"
                 datePublished="2026-04-09"
                 dateModified="2026-04-09"
@@ -69,7 +69,7 @@ export default function HowToGetCitedByPerplexity() {
                         <div className="flex items-center gap-2 flex-wrap">
                             <span className="text-sm text-white font-semibold">Justin Pirrie</span>
                             <span className="text-gray-600 text-xs">·</span>
-                            <span className="text-xs text-gray-400">Founder, AdvertsGPT</span>
+                            <span className="text-xs text-gray-400">Founder &amp; CEO, AdvertiseGPT</span>
                             <span className="text-gray-600 text-xs">·</span>
                             <a href="https://www.linkedin.com/in/justin-pirrie/" target="_blank" rel="noopener noreferrer" className="text-xs text-fuchsia-400 hover:underline">LinkedIn</a>
                         </div>
@@ -89,7 +89,7 @@ export default function HowToGetCitedByPerplexity() {
                         <li className="flex gap-2"><span className="text-fuchsia-400 shrink-0">→</span> Allow PerplexityBot in robots.txt — blocking it makes citation impossible</li>
                         <li className="flex gap-2"><span className="text-fuchsia-400 shrink-0">→</span> Answer-first content structure is the single highest-leverage optimisation</li>
                         <li className="flex gap-2"><span className="text-fuchsia-400 shrink-0">→</span> Third-party mentions (Reddit, publications, directories) are weighted heavily</li>
-                        <li className="flex gap-2"><span className="text-fuchsia-400 shrink-0">→</span> Perplexity often shows the sources behind an answer</li>
+                        <li className="flex gap-2"><span className="text-fuchsia-400 shrink-0">→</span> Perplexity has the highest citation rate for new brands of any AI platform</li>
                     </ul>
                 </div>
 
@@ -248,7 +248,7 @@ export default function HowToGetCitedByPerplexity() {
                     <p className="text-xs text-gray-500 uppercase tracking-widest mb-3">Related Reading</p>
                     <div className="space-y-2">
                         <Link href="/blog/what-is-geo-optimization" className="block text-sm text-fuchsia-400 hover:underline">→ What Is GEO? The Complete Guide to Generative Engine Optimization</Link>
-                        <Link href="/blog/how-to-rank-in-chatgpt" className="block text-sm text-fuchsia-400 hover:underline">→ How to Rank in ChatGPT: practical steps for 2026</Link>
+                        <Link href="/blog/how-to-rank-in-chatgpt" className="block text-sm text-fuchsia-400 hover:underline">→ How to Rank in ChatGPT: 7 Proven Strategies for 2026</Link>
                         <Link href="/blog/aeo-vs-seo" className="block text-sm text-fuchsia-400 hover:underline">→ AEO vs SEO: What&apos;s the Difference and Why Both Matter in 2026</Link>
                     </div>
                 </div>

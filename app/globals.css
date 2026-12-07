@@ -59,51 +59,6 @@ body {
   color: #000000;
 }
 
-@keyframes orbit-spin {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@keyframes orbit-counter {
-  from {
-    transform: rotate(var(--orbit-angle, 0deg));
-  }
-  to {
-    transform: rotate(calc(var(--orbit-angle, 0deg) - 360deg));
-  }
-}
-
-@keyframes float-y {
-  0%,
-  100% {
-    transform: translate(-50%, -50%);
-  }
-  50% {
-    transform: translate(-50%, calc(-50% - 12px));
-  }
-}
-
-.motion-safe-spin {
-  animation: orbit-spin 28s linear infinite;
-}
-
-.motion-safe-counter {
-  animation: orbit-counter 28s linear infinite;
-}
-
-.motion-safe-float {
-  animation: float-y 5.5s ease-in-out infinite;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .motion-safe-spin,
-  .motion-safe-counter,
-  .motion-safe-float {
-    animation: none !important;
-  }
-}
-
 /* Hide Spline Watermark */
 spline-viewer::part(logo),
 canvas + a[href*="spline"],

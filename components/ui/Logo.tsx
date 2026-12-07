@@ -27,7 +27,7 @@ export function Logo({
                 
                 <Image
                     src="/images/logo-icon.png"
-                    alt="AdvertsGPT logo"
+                    alt="AdvertiseGPT Logo Mark"
                     width={iconSize}
                     height={iconSize}
                     className="object-contain relative z-10 transition-transform duration-700 group-hover:scale-110"
@@ -37,7 +37,7 @@ export function Logo({
             
             {showText && (
                 <span className={clsx("font-display font-bold tracking-tight transition-all duration-500", textSize)}>
-                    <span className="text-white group-hover:text-primary transition-colors duration-500">Adverts</span>
+                    <span className="text-white group-hover:text-primary transition-colors duration-500">Advertise</span>
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary ml-[1px]">GPT</span>
                 </span>
             )}

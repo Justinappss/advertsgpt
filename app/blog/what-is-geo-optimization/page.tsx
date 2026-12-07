@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArticleSchema } from "@/components/ui/ArticleSchema";
 
 export const metadata: Metadata = {
-    title: "What Is GEO (Generative Engine Optimization)? The Complete 2026 Guide | AdvertsGPT",
+    title: "What Is GEO (Generative Engine Optimization)? The Complete 2026 Guide | AdvertiseGPT",
     description: "Generative Engine Optimization (GEO) is how brands get cited by ChatGPT, Perplexity, Gemini, and Claude. Learn the complete framework and exactly how to implement it.",
     alternates: { canonical: "https://advertsgpt.com/blog/what-is-geo-optimization" },
 };
@@ -19,7 +19,7 @@ const FAQS = [
     },
     {
         question: "Why does GEO matter in 2026?",
-        answer: "GEO is the work of making your business easier for an AI answer to mention. This guide explains the idea. It does not promise a share of searches or a ranking."
+        answer: "Over 40% of informational search queries are now answered directly by AI engines without a Google click. ChatGPT processes 2.5 billion prompts per day. Perplexity answers 100 million queries per week. Brands visible in AI answers get cited as authorities — brands that aren't are invisible to an increasingly large share of their potential customers. GEO matters now because the window to establish AI authority before your competitors do is closing fast."
     },
     {
         question: "How do AI engines decide which brands to cite?",
@@ -68,7 +68,7 @@ export default function WhatIsGEO() {
                     <div className="w-10 h-10 rounded-full bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center text-white font-bold text-sm flex-shrink-0">JP</div>
                     <div>
                         <p className="text-sm font-semibold text-white">Justin Pirrie</p>
-                        <p className="text-xs text-gray-500">Founder, AdvertsGPT · April 9, 2026</p>
+                        <p className="text-xs text-gray-500">Founder, AdvertiseGPT · April 9, 2026</p>
                     </div>
                 </div>
 
@@ -100,7 +100,7 @@ export default function WhatIsGEO() {
                     </p>
 
                     <p>
-                        People ask AI tools for recommendations as well as searching Google. If your business is not in the answer, that person may never see you. This guide explains the idea. It does not promise you will be the one mentioned.
+                        ChatGPT processes <strong className="text-white">2.5 billion prompts per day</strong>. Perplexity answers <strong className="text-white">100 million queries per week</strong>. Over 40% of informational search queries are now answered by AI without a Google click ever happening. The user gets their answer, closes the tab, and moves on — and your brand was either in that answer or it wasn&apos;t.
                     </p>
 
                     <p>
@@ -296,7 +296,7 @@ export default function WhatIsGEO() {
                         <p className="text-xs font-mono text-gray-600 uppercase tracking-widest mb-4">Related Articles</p>
                         <div className="space-y-3">
                             <Link href="/blog/how-to-rank-in-chatgpt" className="flex items-center gap-2 text-sm text-gray-400 hover:text-cyan-400 transition-colors">
-                                → How to Rank in ChatGPT: practical steps for 2026
+                                → How to Rank in ChatGPT: 7 Proven Strategies for 2026
                             </Link>
                             <Link href="/blog/aeo-vs-seo" className="flex items-center gap-2 text-sm text-gray-400 hover:text-cyan-400 transition-colors">
                                 → AEO vs SEO: What&apos;s the Difference and Why Both Matter

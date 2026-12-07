@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "Blog | AdvertsGPT — GEO & AEO Insights",
+    title: "Blog | AdvertiseGPT — GEO & AEO Insights",
     description: "Expert insights on Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), and how to rank your brand in ChatGPT, Perplexity, and Gemini.",
 };
 
@@ -19,7 +19,7 @@ const posts = [
     {
         slug: "how-to-get-cited-by-perplexity",
         title: "How to Get Your Brand Cited by Perplexity AI: The Complete 2026 Guide",
-        description: "How Perplexity cites sources, and what a small business can do to be easier to mention.",
+        description: "Perplexity AI has the highest citation rate of any AI search engine. Here's the exact strategy to get your brand cited and recommended in Perplexity answers.",
         date: "April 9, 2026",
         readTime: "9 min read",
         tag: "Perplexity AI",
@@ -27,8 +27,8 @@ const posts = [
     },
     {
         slug: "how-to-rank-in-chatgpt",
-        title: "How to be mentioned in ChatGPT: practical steps for 2026",
-        description: "Ways to make your business easier for ChatGPT to mention. No guaranteed ranking.",
+        title: "How to Rank in ChatGPT: 7 Proven Strategies for 2026",
+        description: "ChatGPT processes 2.5 billion prompts per day. Here's the exact playbook to get your brand cited and recommended in ChatGPT responses.",
         date: "April 2026",
         readTime: "10 min read",
         tag: "ChatGPT Ranking",
@@ -37,7 +37,7 @@ const posts = [
     {
         slug: "aeo-vs-seo",
         title: "AEO vs SEO: What's the Difference and Why Both Matter in 2026",
-        description: "SEO is Google. AEO is being mentioned when someone asks an AI. Here is how they differ.",
+        description: "SEO gets you to page one of Google. AEO gets you cited by AI. With 40% of search traffic shifting to AI platforms, here's why you need both — and how they work together.",
         date: "April 2026",
         readTime: "7 min read",
         tag: "Strategy",
@@ -46,7 +46,7 @@ const posts = [
     {
         slug: "how-to-rank-in-google-ai-overviews",
         title: "How to Rank in Google AI Overviews: 7 Strategies for 2026",
-        description: "What Google's AI Overviews are, and practical steps a small business can take.",
+        description: "Google AI Overviews appear in over 25% of searches and sit above every organic result. Here's the exact playbook to get your brand cited at position zero in Google's AI-generated answers.",
         date: "April 15, 2026",
         readTime: "9 min read",
         tag: "Google AI Overviews",
@@ -59,14 +59,14 @@ export default function BlogIndex() {
         <main className="min-h-screen bg-[#050505] text-white">
             <div className="container mx-auto px-6 max-w-4xl py-24">
                 <div className="mb-12">
-                    <Link href="/" className="text-primary text-sm hover:underline">← Back to AdvertsGPT</Link>
+                    <Link href="/" className="text-primary text-sm hover:underline">← Back to AdvertiseGPT</Link>
                 </div>
 
                 <div className="mb-16">
                     <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/20 bg-primary/5 mb-6">
                         <span className="text-[10px] font-mono tracking-[0.2em] text-primary uppercase font-bold">GEO & AEO Insights</span>
                     </div>
-                    <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">The AdvertsGPT Blog</h1>
+                    <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">The AdvertiseGPT Blog</h1>
                     <p className="text-gray-400 text-lg">Expert guides on ranking your brand in the age of AI search.</p>
                 </div>
 

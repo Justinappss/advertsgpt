@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-    title: "Terms of Service | AdvertsGPT",
-    description: "AdvertsGPT Terms of Service — the rules governing your use of our GEO and AEO platform.",
+    title: "Terms of Service | AdvertiseGPT",
+    description: "AdvertiseGPT Terms of Service — the rules governing your use of our GEO and AEO platform.",
 };
 
 export default function TermsOfService() {
@@ -11,7 +11,7 @@ export default function TermsOfService() {
         <main className="min-h-screen bg-[#050505] text-white">
             <div className="container mx-auto px-6 max-w-3xl py-24">
                 <div className="mb-12">
-                    <Link href="/" className="text-primary text-sm hover:underline">← Back to AdvertsGPT</Link>
+                    <Link href="/" className="text-primary text-sm hover:underline">← Back to AdvertiseGPT</Link>
                 </div>
 
                 <h1 className="text-4xl font-display font-bold mb-4">Terms of Service</h1>
@@ -21,19 +21,18 @@ export default function TermsOfService() {
 
                     <section>
                         <h2 className="text-xl font-bold text-white mb-3">1. Acceptance of Terms</h2>
-                        <p>By accessing or using AdvertsGPT (&quot;Service&quot;), you agree to be bound by these Terms of Service. If you do not agree to these terms, do not use the Service. These terms apply to all visitors, users, and customers.</p>
+                        <p>By accessing or using AdvertiseGPT (&quot;Service&quot;), you agree to be bound by these Terms of Service. If you do not agree to these terms, do not use the Service. These terms apply to all visitors, users, and customers.</p>
                     </section>
 
                     <section>
                         <h2 className="text-xl font-bold text-white mb-3">2. Description of Service</h2>
-                        <p>AdvertsGPT provides fixed-price consultancy for UK small businesses, including:</p>
+                        <p>AdvertiseGPT provides Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) services, including:</p>
                         <ul className="list-disc pl-6 space-y-2 mt-3">
-                            <li>Claude set-up: workflows, connections to tools you already use, and staff training</li>
-                            <li>GEO and SEO as an add-on, including a free AI visibility check</li>
-                            <li>AI bot automations that we configure and can look after</li>
-                            <li>An optional deeper visibility report (a one-off paid feature, currently £19.99)</li>
+                            <li>Free AI visibility audits analysing brand presence across AI platforms</li>
+                            <li>Self-service software subscriptions for ongoing AI visibility tracking</li>
+                            <li>Fully managed agency services for AI visibility improvement</li>
+                            <li>The &quot;Beast Mode&quot; detailed analysis report (premium, paid feature)</li>
                         </ul>
-                        <p className="mt-3">Package prices are in pounds and agreed in writing before work starts. We do not bill by the hour. Monthly care is sold only after a build. Clients buy their own Claude plan. AdvertsGPT is an independent agency, not affiliated with Anthropic. Claude is a trademark of Anthropic.</p>
                     </section>
 
                     <section>
@@ -42,8 +41,8 @@ export default function TermsOfService() {
                     </section>
 
                     <section>
-                        <h2 className="text-xl font-bold text-white mb-3">4. Third-party products</h2>
-                        <p>The packages on this site are AdvertsGPT&apos;s own work. We do not sell them as a trial of someone else&apos;s software. The visibility check may call third-party AI services to produce an estimate. Those estimates are not a promise of ranking or revenue.</p>
+                        <h2 className="text-xl font-bold text-white mb-3">4. Affiliate Relationships</h2>
+                        <p>AdvertiseGPT has affiliate relationships with certain third-party software providers. Links to third-party products on this site may be affiliate links, meaning we may earn a commission if you make a purchase. This does not affect the price you pay. We only recommend products we genuinely believe provide value.</p>
                     </section>
 
                     <section>
@@ -60,18 +59,18 @@ export default function TermsOfService() {
 
                     <section>
                         <h2 className="text-xl font-bold text-white mb-3">6. Results and Disclaimers</h2>
-                        <p>AI visibility scores, competitor analyses, and recommendations provided by AdvertsGPT are generated using AI models and represent estimates based on available data. We do not guarantee specific rankings, citation counts, or revenue outcomes. Results vary based on industry, competition, content quality, and factors outside our control.</p>
+                        <p>AI visibility scores, competitor analyses, and recommendations provided by AdvertiseGPT are generated using AI models and represent estimates based on available data. We do not guarantee specific rankings, citation counts, or revenue outcomes. Results vary based on industry, competition, content quality, and factors outside our control.</p>
                         <p className="mt-3">AI platforms (ChatGPT, Perplexity, Gemini, Claude) independently determine their outputs. We cannot guarantee that following our recommendations will result in your brand being cited or recommended by any specific AI platform.</p>
                     </section>
 
                     <section>
                         <h2 className="text-xl font-bold text-white mb-3">7. Intellectual Property</h2>
-                        <p>All content, branding, software, and materials on the AdvertsGPT platform are owned by or licensed to AdvertsGPT AI. You may not reproduce, distribute, or create derivative works without written permission. Audit reports generated for your specific business are yours to use for your own marketing purposes.</p>
+                        <p>All content, branding, software, and materials on the AdvertiseGPT platform are owned by or licensed to AdvertiseGPT AI. You may not reproduce, distribute, or create derivative works without written permission. Audit reports generated for your specific business are yours to use for your own marketing purposes.</p>
                     </section>
 
                     <section>
                         <h2 className="text-xl font-bold text-white mb-3">8. Limitation of Liability</h2>
-                        <p>To the maximum extent permitted by law, AdvertsGPT shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the Service. Our total liability for any claim shall not exceed the amount you paid us in the 3 months preceding the claim.</p>
+                        <p>To the maximum extent permitted by law, AdvertiseGPT shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the Service. Our total liability for any claim shall not exceed the amount you paid us in the 3 months preceding the claim.</p>
                     </section>
 
                     <section>

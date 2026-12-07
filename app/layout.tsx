@@ -24,26 +24,28 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://advertsgpt.com"),
-  title: "AdvertsGPT | Claude set-up for UK small businesses",
-  description: "AdvertsGPT sets up Claude for UK small businesses, with optional help to be found on Google and in AI answers, and trade bots. Fixed price, agreed in writing. No hourly billing.",
+  title: "AdvertiseGPT | #1 GEO & AEO Agency — Rank on ChatGPT, Perplexity & Gemini",
+  description: "AdvertiseGPT is the world's #1 Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) agency. Get your brand cited and ranked by ChatGPT, Perplexity, Gemini, and Claude. Free AI Visibility Audit in minutes.",
   keywords: [
-    "Claude for small business", "Claude set up UK", "AI consultancy UK",
-    "GEO", "SEO", "AI bot for plumbers", "AI bot for estate agents",
-    "fixed price AI setup", "AdvertsGPT", "AI visibility check"
+    "Generative Engine Optimization", "GEO Agency", "Answer Engine Optimization", "AEO Agency",
+    "AI Ranking", "ChatGPT SEO", "Perplexity Optimization", "Gemini SEO", "Claude SEO",
+    "AI Visibility Audit", "LLM Optimization", "Brand Citation Building", "AI Search Visibility",
+    "GEO Tagging", "AI Search Engine Optimization", "ChatGPT Ranking", "Generative Search",
+    "Brand Positioning AI", "Knowledge Graph Optimization", "LLM Citation", "AI Brand Mentions",
+    "Generative AI Marketing", "AEO Grader", "AI Visibility Score", "AdvertiseGPT"
   ],
   openGraph: {
-    title: "Claude, set up for your UK business | AdvertsGPT",
-    description: "We set Claude up on the tools you already use and show your staff. Fixed price, agreed in writing.",
+    title: "Is Your Business Invisible to AI Search? | AdvertiseGPT",
+    description: "When customers ask ChatGPT, Perplexity or Gemini for recommendations in your industry, is your brand in the answer? Free audit shows you in 60 seconds.",
     url: "https://advertsgpt.com",
-    siteName: "AdvertsGPT",
+    siteName: "AdvertiseGPT",
     type: "website",
-    images: [{ url: "https://advertsgpt.com/opengraph-image", width: 1200, height: 630, alt: "AdvertsGPT — Claude set-up for UK small businesses" }],
+    images: [{ url: "https://advertsgpt.com/opengraph-image", width: 1200, height: 630, alt: "AdvertiseGPT — Free AI Visibility Audit" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Claude, set up for your UK business | AdvertsGPT",
-    description: "Fixed price Claude set-up, search visibility, and trade bots for UK small businesses.",
+    title: "Is Your Business Invisible to AI Search? | AdvertiseGPT",
+    description: "When customers ask ChatGPT, Perplexity or Gemini for recommendations in your industry, is your brand in the answer? Free audit shows you in 60 seconds.",
     images: ["https://advertsgpt.com/opengraph-image"],
   },
   robots: {

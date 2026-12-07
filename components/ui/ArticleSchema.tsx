@@ -14,8 +14,8 @@ export function ArticleSchema({ headline, description, url, datePublished, dateM
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Justin Pirrie",
-        "jobTitle": "Founder",
-        "worksFor": { "@type": "Organization", "name": "AdvertsGPT", "url": "https://advertsgpt.com" },
+        "jobTitle": "Founder & CEO",
+        "worksFor": { "@type": "Organization", "name": "AdvertiseGPT", "url": "https://advertsgpt.com" },
         "url": "https://advertsgpt.com",
         "sameAs": ["https://www.linkedin.com/in/justin-pirrie/", "https://www.linkedin.com/company/advertsgpt", "https://advertsgpt.com"]
     };
@@ -35,7 +35,7 @@ export function ArticleSchema({ headline, description, url, datePublished, dateM
         },
         "publisher": {
             "@type": "Organization",
-            "name": "AdvertsGPT",
+            "name": "AdvertiseGPT",
             "url": "https://advertsgpt.com",
             "logo": {
                 "@type": "ImageObject",
