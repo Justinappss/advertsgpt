@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, Send, Sparkles } from "lucide-react";
 import { DesktopSpline } from "../visual/DesktopSpline";
@@ -31,6 +32,7 @@ function CyclopsEyeSVG({ size = 24, className = "" }: { size?: number; className
 }
 
 export function CyclopsChat() {
+  const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [robotLoaded, setRobotLoaded] = useState(false);
   const [messages, setMessages] = useState<Message[]>([WELCOME_MESSAGE]);
@@ -134,6 +136,8 @@ export function CyclopsChat() {
       sendMessage();
     }
   }
+
+  if (pathname === "/") return null;
 
   return (
     <>
