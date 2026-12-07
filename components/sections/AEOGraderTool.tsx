@@ -31,7 +31,7 @@ import { ScoreGauge } from "../ui/ScoreGauge";
 import { PlatformCard } from "../ui/PlatformCard";
 import { clsx } from "clsx";
 import { RadarChart } from "../ui/RadarChart";
-import Spline from '@splinetool/react-spline';
+import { DesktopSpline } from "../visual/DesktopSpline";
 
 // Inside Results view
 const radarData = [
@@ -496,7 +496,7 @@ export function AEOGraderTool() {
         <section id="score" className="py-24 relative overflow-hidden min-h-screen" ref={resultsRef}>
             {/* Spline 3D Interactive Background Layer */}
             <div className="absolute inset-0 z-[1] opacity-60 pointer-events-none overflow-hidden flex items-center justify-center">
-                <Spline scene="https://prod.spline.design/6Wq1Q7YGyM-iab9i/scene.splinecode" />
+                <DesktopSpline scene="https://prod.spline.design/6Wq1Q7YGyM-iab9i/scene.splinecode" style={{ width: "100%", height: "100%" }} />
             </div>
             {/* Brute force overlay for Spline Background watermark */}
             <div className="absolute bottom-0 right-0 w-48 h-12 bg-[#050505] z-[10] pointer-events-none" />
@@ -896,7 +896,7 @@ export function AEOGraderTool() {
                                 </section>
                             </div>
 
-                            {/* Affiliate CTA — Disguised as AdvertiseGPT Recommendation */}
+                            {/* Next step: fixed-price help, not a third-party trial */}
                             <motion.div
                                 initial={{ opacity: 0, y: 16 }}
                                 animate={{ opacity: 1, y: 0 }}
@@ -908,15 +908,15 @@ export function AEOGraderTool() {
                                         <TrendingUp className="w-6 h-6 text-primary" />
                                     </div>
                                     <div>
-                                        <p className="text-white font-bold text-sm">Want to track this score in real-time?</p>
-                                        <p className="text-gray-500 text-xs font-mono">Monitor how AI engines cite your brand — updated daily.</p>
+                                        <p className="text-white font-bold text-sm">Want help with what this shows?</p>
+                                        <p className="text-gray-500 text-xs font-mono">Fixed price, agreed in writing. No hourly billing.</p>
                                     </div>
                                 </div>
                                 <button
-                                    onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}
+                                    onClick={() => document.getElementById('packages')?.scrollIntoView({ behavior: 'smooth' })}
                                     className="shrink-0 px-6 py-3 bg-primary/10 hover:bg-primary/20 border border-primary/30 rounded-xl text-primary text-xs font-bold uppercase tracking-widest transition-all duration-300 hover:shadow-[0_0_30px_rgba(0,240,255,0.15)]"
                                 >
-                                    Fix My Visibility →
+                                    See fixed prices →
                                 </button>
                             </motion.div>
 
@@ -1354,16 +1354,16 @@ export function AEOGraderTool() {
                                                     </div>
                                                     <h4 className="text-xl font-bold text-white">Want Us to Execute This For You?</h4>
                                                     <p className="text-gray-400 text-sm max-w-lg mx-auto leading-relaxed">
-                                                        Every insight above is real. Executing it takes expertise. Our team implements the full AEO protocol — schema, content, citations, authority — so you dominate AI answers while you focus on your business.
+                                                        The scores above are estimates from this check. If you want the work done, we agree a written scope and a fixed price before we start.
                                                     </p>
                                                     <button
-                                                        onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}
+                                                        onClick={() => document.getElementById('packages')?.scrollIntoView({ behavior: 'smooth' })}
                                                         className="inline-flex items-center gap-2 px-8 py-4 bg-primary/10 hover:bg-primary/20 border border-primary/30 rounded-2xl text-primary text-sm font-bold uppercase tracking-wider transition-all duration-300 hover:shadow-[0_0_40px_rgba(0,240,255,0.2)] mt-2"
                                                     >
                                                         <Zap className="w-4 h-4" />
-                                                        See Our AEO Service Plans
+                                                        See the packages
                                                     </button>
-                                                    <p className="text-[9px] text-gray-600 font-mono">AdvertiseGPT · The World's First AEO Agency</p>
+                                                    <p className="text-[9px] text-gray-600 font-mono">AdvertsGPT · Fixed price, agreed in writing</p>
                                                 </motion.div>
                                             </motion.div>
                                         )}
@@ -1383,11 +1383,11 @@ export function AEOGraderTool() {
                                                     Review your platform scores and free audit findings above. Our team can execute the full AEO strategy for you.
                                                 </p>
                                                 <button
-                                                    onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}
+                                                    onClick={() => document.getElementById('packages')?.scrollIntoView({ behavior: 'smooth' })}
                                                     className="inline-flex items-center gap-2 px-8 py-4 bg-primary/10 hover:bg-primary/20 border border-primary/30 rounded-2xl text-primary text-sm font-bold uppercase tracking-wider transition-all duration-300 hover:shadow-[0_0_40px_rgba(0,240,255,0.2)] mt-2"
                                                 >
                                                     <Zap className="w-4 h-4" />
-                                                    Choose Your Optimization Plan
+                                                    See the packages
                                                 </button>
                                             </motion.div>
                                         )}
@@ -1398,7 +1398,7 @@ export function AEOGraderTool() {
                             {/* Footer Note */}
                             <div className="text-center pt-10 border-t border-white/5">
                                 <p className="text-gray-600 text-xs font-mono uppercase tracking-[0.3em]">
-                                    AdvertiseGPT AEO Protocol v2.4 • Verified 2026
+                                    AdvertsGPT visibility check · Estimates, not a ranking promise
                                 </p>
                             </div>
                         </motion.div>

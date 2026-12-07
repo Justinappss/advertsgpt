@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ArticleSchema } from "@/components/ui/ArticleSchema";
 
 export const metadata: Metadata = {
-    title: "How to Rank in ChatGPT: 7 Proven Strategies for 2026 | AdvertiseGPT",
-    description: "ChatGPT processes 2.5 billion prompts per day. Here's the exact playbook to get your brand cited and recommended in ChatGPT responses in 2026.",
+    title: "How to Rank in ChatGPT: practical steps for 2026 | AdvertsGPT",
+    description: "Practical steps to make a small business easier for ChatGPT to mention. There is no guaranteed ranking.",
     alternates: { canonical: "https://advertsgpt.com/blog/how-to-rank-in-chatgpt" },
 };
 
@@ -35,8 +35,8 @@ export default function HowToRankChatGPT() {
     return (
         <main className="min-h-screen bg-[#050505] text-white">
             <ArticleSchema
-                headline="How to Rank in ChatGPT: 7 Proven Strategies for 2026"
-                description="ChatGPT processes 2.5 billion prompts per day. Here's the exact playbook to get your brand cited and recommended in ChatGPT responses in 2026."
+                headline="How to Rank in ChatGPT: practical steps for 2026"
+                description="Practical steps to make a small business easier for ChatGPT to mention. There is no guaranteed ranking."
                 url="https://advertsgpt.com/blog/how-to-rank-in-chatgpt"
                 datePublished="2026-04-01"
                 dateModified="2026-04-07"
@@ -57,7 +57,7 @@ export default function HowToRankChatGPT() {
                 </div>
 
                 <h1 className="text-3xl md:text-4xl font-display font-bold mb-6 leading-tight">
-                    How to Rank in ChatGPT: 7 Proven Strategies for 2026
+                    How to Rank in ChatGPT: practical steps for 2026
                 </h1>
 
                 {/* Author byline */}
@@ -67,7 +67,7 @@ export default function HowToRankChatGPT() {
                         <div className="flex items-center gap-2 flex-wrap">
                             <span className="text-sm text-white font-semibold">Justin Pirrie</span>
                             <span className="text-gray-600 text-xs">·</span>
-                            <span className="text-xs text-gray-400">Founder &amp; CEO, AdvertiseGPT</span>
+                            <span className="text-xs text-gray-400">Founder, AdvertsGPT</span>
                             <span className="text-gray-600 text-xs">·</span>
                             <a href="https://www.linkedin.com/in/justin-pirrie/" target="_blank" rel="noopener noreferrer" className="text-xs text-violet-400 hover:underline">LinkedIn</a>
                         </div>
@@ -76,7 +76,7 @@ export default function HowToRankChatGPT() {
                 </div>
 
                 <p className="text-gray-400 text-lg leading-relaxed mb-8 border-l-2 border-violet-500/40 pl-6">
-                    ChatGPT processes 2.5 billion prompts per day <span className="text-gray-600 text-sm">(OpenAI, 2025)</span>. When a buyer asks it &quot;what&apos;s the best [your product category]?&quot; — is your brand in the answer? Here&apos;s how to make sure it is.
+                    When a buyer asks ChatGPT for a recommendation in your trade, your business is either mentioned or it is not. These steps make you easier to mention. They do not guarantee it.
                 </p>
 
                 {/* TL;DR box */}

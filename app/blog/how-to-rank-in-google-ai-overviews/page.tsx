@@ -3,8 +3,8 @@ import Link from "next/link";
 import { ArticleSchema } from "@/components/ui/ArticleSchema";
 
 export const metadata: Metadata = {
-    title: "How to Rank in Google AI Overviews: 7 Strategies for 2026 | AdvertiseGPT",
-    description: "Google AI Overviews appear in over 25% of searches. Here's the exact playbook to get your brand cited and featured in Google's AI-generated answers in 2026.",
+    title: "How to Rank in Google AI Overviews: 7 Strategies for 2026 | AdvertsGPT",
+    description: "What Google's AI Overviews are, and practical steps a small business can take. No guaranteed placement.",
     alternates: { canonical: "https://advertsgpt.com/blog/how-to-rank-in-google-ai-overviews" },
 };
 
@@ -44,7 +44,7 @@ export default function HowToRankGoogleAIOverviews() {
         <main className="min-h-screen bg-[#050505] text-white">
             <ArticleSchema
                 headline="How to Rank in Google AI Overviews: 7 Strategies for 2026"
-                description="Google AI Overviews appear in over 25% of searches. Here's the exact playbook to get your brand cited and featured in Google's AI-generated answers in 2026."
+                description="What Google's AI Overviews are, and practical steps a small business can take. No guaranteed placement."
                 url="https://advertsgpt.com/blog/how-to-rank-in-google-ai-overviews"
                 datePublished="2026-04-15"
                 dateModified="2026-04-15"
@@ -75,7 +75,7 @@ export default function HowToRankGoogleAIOverviews() {
                         <div className="flex items-center gap-2 flex-wrap">
                             <span className="text-sm text-white font-semibold">Justin Pirrie</span>
                             <span className="text-gray-600 text-xs">·</span>
-                            <span className="text-xs text-gray-400">Founder &amp; CEO, AdvertiseGPT</span>
+                            <span className="text-xs text-gray-400">Founder, AdvertsGPT</span>
                             <span className="text-gray-600 text-xs">·</span>
                             <a href="https://www.linkedin.com/in/justin-pirrie/" target="_blank" rel="noopener noreferrer" className="text-xs text-amber-400 hover:underline">LinkedIn</a>
                         </div>
@@ -84,7 +84,7 @@ export default function HowToRankGoogleAIOverviews() {
                 </div>
 
                 <p className="text-gray-400 text-lg leading-relaxed mb-8 border-l-2 border-amber-500/40 pl-6">
-                    Google AI Overviews now appear in over 25% of all searches <span className="text-gray-600 text-sm">(BrightEdge, 2025)</span>. They sit above every organic result on the page. Getting cited in one puts your brand at position zero — before anyone scrolls. Here&apos;s exactly how to get there.
+                    Google sometimes shows an AI summary above the usual results. This guide explains practical steps a small business can take. It does not promise a placement.
                 </p>
 
                 {/* TL;DR box */}
@@ -274,7 +274,7 @@ export default function HowToRankGoogleAIOverviews() {
                 <div className="mt-12 p-5 rounded-2xl border border-white/[0.06] bg-white/[0.02]">
                     <p className="text-xs text-gray-500 uppercase tracking-widest mb-3">Related Reading</p>
                     <div className="space-y-2">
-                        <Link href="/blog/how-to-rank-in-chatgpt" className="block text-sm text-amber-400 hover:underline">→ How to Rank in ChatGPT: 7 Proven Strategies for 2026</Link>
+                        <Link href="/blog/how-to-rank-in-chatgpt" className="block text-sm text-amber-400 hover:underline">→ How to Rank in ChatGPT: practical steps for 2026</Link>
                         <Link href="/blog/how-to-get-cited-by-perplexity" className="block text-sm text-amber-400 hover:underline">→ How to Get Your Brand Cited by Perplexity AI</Link>
                         <Link href="/blog/aeo-vs-seo" className="block text-sm text-amber-400 hover:underline">→ AEO vs SEO: What&apos;s the Difference and Why Both Matter in 2026</Link>
                     </div>
